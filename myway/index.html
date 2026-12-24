@@ -337,7 +337,7 @@ p,.sub,.ans li{text-wrap:pretty}
     </svg>
     <div class="in" style="padding-inline:max(5vw,18px);max-width:1240px">
       <header><h1><span class="mid">내가 나로 살아가는 미래 설계</span> <span>퇴직 후의 고민,<br>스스로 답을 찾는 곳</span></h1><p id="date"></p></header>
-      <div class="ask" id="ask"><h2>어떤 고민이 있으세요?</h2><p class="sub">고민을 누르면 무엇부터 하면 좋을지 알려 드려요.</p><button id="resume" hidden></button><div class="pick" id="pick"><div id="asks" aria-live="polite"></div></div><p class="sub" id="asof" style="margin:0" hidden>2026년 12월에 확인한 내용입니다. 제도는 바뀔 수 있으니 정확한 기준과 금액은 연결된 곳에서 확인하세요.</p></div>
+      <div class="ask" id="ask"><h2>어떤 고민이 있으세요?</h2><p class="sub">가입 없이 무료로 씁니다. 다 하지 않아도 됩니다. 오늘은 고민 하나만 골라 보세요.</p><button id="resume" hidden></button><div class="pick" id="pick"><div id="asks" aria-live="polite"></div></div><p class="sub" id="asof" style="margin:0" hidden>2026년 12월에 확인한 내용입니다. 제도는 바뀔 수 있으니 정확한 기준과 금액은 연결된 곳에서 확인하세요.</p></div>
       <ol class="steps"><li><b>1</b>고민을 고르고</li><li><b>2</b>먼저 할 일을 해 보고</li><li><b>3</b>나를 점검합니다</li></ol>
     </div>
   </div>
@@ -346,7 +346,7 @@ p,.sub,.ans li{text-wrap:pretty}
   <div class="rechead"><div class="in"><h2>내 생활 기록하기</h2><p class="sub">아래에서 오늘 한 일을 표시하면 「내가 해낸 일」에 하나씩 쌓입니다.</p></div></div>
   <div id="winhome"></div>
   <nav id="board" aria-label="상황별 보기"></nav>
-  <div class="band ref" id="ref"><div class="in stackv"><h2>참고 정보</h2><p class="sub">퇴직 후의 생활을 더 읽고 보고 싶을 때 눌러 보세요.</p><div class="links" id="rlinks"></div><p id="mine" hidden>나에게만 보이는 기록: <a href="#writing">글쓰기</a> · <a href="#talk">상담 문의</a></p></div></div>
+  <div class="band ref" id="ref"><div class="in stackv"><h2>참고 정보</h2><p class="sub">답을 찾을 때는 웹북, 적고 점검할 때는 마이웨이(지금 이곳)를 쓰세요.</p><div class="links" id="rlinks"></div><p id="mine" hidden>나에게만 보이는 기록: <a href="#writing">글쓰기</a> · <a href="#talk">상담 문의</a></p></div></div>
   <div class="band talkband"><div class="in"><div><h2>퇴직 후의 고민, 함께 이야기해요</h2><p>1:1 상담이며, 1인 1회 2시간 예약제입니다. 버튼을 누르면 카카오톡 오픈채팅이 열립니다.</p></div><a class="chat" href="https://open.kakao.com/o/sqA8ujZi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5C6.5 3.5 2 7 2 11.3c0 2.8 1.9 5.2 4.700 6.600L5.700 21.500l4.200-2.700c.7.1 1.400.2 2.100.2 5.500 0 10-3.500 10-7.700S17.500 3.500 12 3.500z"/></svg>퇴직 고민, 채팅으로 상담하기</a></div></div>
 </section>
 
@@ -388,7 +388,7 @@ p,.sub,.ans li{text-wrap:pretty}
     <div class="stackv"><h2>모아 둔 돈과 계산 기준</h2><p class="sub sv">적으면 자동으로 저장됩니다.</p><div class="nums" id="f-base"></div><p class="read" id="r-save"></p></div>
     <div class="stackv"><h2>계산할 때 알아 두세요</h2>
       <p>세금과 갑자기 드는 큰돈은 빠져 있습니다. 실제보다 조금 좋게 나올 수 있어요. 나중에 남는 돈은 물가가 오른 그때의 금액이라, 지금 돈으로 치면 더 적은 금액입니다.</p>
-      <p>국민연금은 1965~1968년생의 원래 받는 나이인 64세가 기준입니다. 1년 당기면 6% 줄고, 1년 늦추면 7.2% 늘어나는 것으로 계산했습니다.</p>
+      <p>국민연금은 지금 나이로 보아 원래 받는 나이인 <span id="npbase">64</span>세가 기준입니다. 1965~68년생은 64세, 1969년생부터 65세예요. 태어난 해와 다르면 지금 나이 칸을 확인하세요. 1년 당기면 6% 줄고, 1년 늦추면 7.2% 늘어나는 것으로 계산했습니다.</p>
       <p>일찍 받는 동안 버는 돈이 일정 금액을 넘으면 연금이 멈출 수 있습니다. 신청 전에 국민연금공단(국번 없이 1355)에 확인하세요.</p>
       <p class="tap"><a href="https://www.nps.or.kr">국민연금공단 열기</a></p></div>
   </div></div>
@@ -543,7 +543,7 @@ const DQ=['살면서 가장 즐거웠던 일은 무엇인가요?','살면서 가
 const dqOf=k=>{const d=parse(k);return DQ[Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)%DQ.length]};
 const HABITS=[['med','명상'],['blog','블로그'],['tistory','티스토리'],['cafe','네이버 카페']];
 const FIELDS={
- 'f-in':[['pen','퇴직·개인연금',90,'만원'],['work','용돈벌이 수입',30,'만원'],['nps','국민연금 (64세에 받을 돈)',140,'만원']],
+ 'f-in':[['pen','퇴직·개인연금',90,'만원'],['work','용돈벌이 수입',30,'만원'],['nps','국민연금 (<span id="npage">64</span>세에 받을 돈)',140,'만원']],
  'f-out':[['food','식비',80,'만원'],['home','관리비·집',40,'만원'],['ins','보험·병원',45,'만원'],['hi','건강보험료',20,'만원'],['move','통신·교통',30,'만원'],['gift','경조사·용돈',45,'만원']],
  'f-base':[['save','모아 둔 돈',25000,'만원'],['age','지금 나이',58,'세'],['wend','용돈벌이를 그만둘 나이',68,'세'],['rate','1년 투자 수익률',3,'%'],['infl','1년 물가 상승률',2,'%']]};
 const SAMPLE={start:64};Object.values(FIELDS).flat().forEach(f=>SAMPLE[f[0]]=f[2]);
@@ -652,14 +652,16 @@ $('toast').lastChild.onclick=()=>{undoFn?.();$('toast').hidden=true};
 const toggle=(k,h,name)=>{const old=day(k)[h];setDay(k,{[h]:old?0:1});if(old)toast(name+' 표시를 지웠어요.',()=>setDay(k,{[h]:old}))};
 
 /* ---------- 돈 계산 ---------- */
-const plan=()=>({...SAMPLE,...D.plan});
-const fac=s=>s<64?1-.06*(64-s):1+.072*(s-64);
+/* 원래 받는 나이: 태어난 해로 정한다. 당기고 늦추는 나이는 앞뒤 5년 안 */
+const norm=a=>{const y=new Date().getFullYear()-a;return y<1957?61:y<1961?62:y<1965?63:y<1969?64:65},opts=n=>[n-4,n-2,n,n+3,n+5];
+const plan=()=>{const p={...SAMPLE,...D.plan},n=norm(p.age);if(!opts(n).includes(p.start))p.start=n;else if(D.plan?.start===undefined)p.start=n;p.n=n;return p};
+const fac=(s,n)=>s<n?1-.06*(n-s):1+.072*(s-n);
 function calc(p){
   const out=FIELDS['f-out'].reduce((a,f)=>a+p[f[0]],0);
-  const inn=p.pen+(p.age<p.wend?p.work:0)+(p.age>=p.start?p.nps*fac(p.start):0);
+  const inn=p.pen+(p.age<p.wend?p.work:0)+(p.age>=p.start?p.nps*fac(p.start,p.n):0);
   const pts=[[p.age,p.save]];let bal=p.save,end=null;
   for(let a=p.age;a<95;a++){const g=(1+p.infl/100)**(a-p.age);
-    const net=12*(p.pen+(a<p.wend?p.work:0)+(a>=p.start?p.nps*fac(p.start)*g:0)-out*g);
+    const net=12*(p.pen+(a<p.wend?p.work:0)+(a>=p.start?p.nps*fac(p.start,p.n)*g:0)-out*g);
     bal=bal*(1+p.rate/100)+net;if(bal<0&&end===null)end=a;pts.push([a+1,Math.max(0,bal)]);if(end!==null)bal=0}
   if(end!==null)pts.forEach(q=>{if(q[0]>end)q[1]=0});
   return{out,inn,pts,end}}
@@ -686,7 +688,7 @@ const ro=new ResizeObserver(chart);ro.observe($('chart'));
 /* 숫자 칸 */
 for(const g in FIELDS)$(g).innerHTML=FIELDS[g].map(f=>`<label for="p-${f[0]}"><span>${f[1]} <span class="tag" id="x-${f[0]}">예시</span></span><input id="p-${f[0]}" inputmode="decimal" autocomplete="off"><u>${f[3]}</u></label>`).join('');
 $('f-view').innerHTML=VIEWS.map(v=>`<label for="v-${v[0]}"><span>${v[1]}</span><input id="v-${v[0]}" inputmode="numeric" autocomplete="off"><u>회</u></label>`).join('');
-const ALL=Object.values(FIELDS).flat().map(f=>f[0]);
+const ALL=Object.values(FIELDS).flat().map(f=>f[0]),BASIC=['rate','infl'];BASIC.forEach(k=>$('x-'+k).textContent='기본값');
 const LIM={age:[40,94],wend:[40,95],rate:[0,20],infl:[0,20]};
 ALL.forEach(k=>{const e=$('p-'+k);
   const val=()=>{let n=num(e.value);if(LIM[k])n=Math.min(LIM[k][1],Math.max(LIM[k][0],n));if(k==='age'||k==='wend')n=Math.round(n);return n};
@@ -751,7 +753,7 @@ let owned=false;const owner=()=>!!((mode==='db'&&seen)||D.talk||D.todo||D.views)
 function render(){
   const now=new Date(),T=key(now),t=day(T),p=plan(),c=calc(p),mon=monday(now);
   $('date').textContent=`${now.getFullYear()}년 ${now.getMonth()+1}월 ${now.getDate()}일 ${WD[now.getDay()]}요일`;
-  const gap=c.inn-c.out,left=ALL.filter(k=>D.plan?.[k]===undefined).length,ex=left?' <span class="tag">예시 숫자 포함</span>':'';
+  const gap=c.inn-c.out,left=ALL.filter(k=>!BASIC.includes(k)&&D.plan?.[k]===undefined).length,ex=left?' <span class="tag">예시 숫자 포함</span>':'';
   const hs=homes(),td=todos().filter(x=>!x.done),tk=talks(),m=T.slice(0,7),tm=tk.filter(x=>x.d.startsWith(m)).length,st=streak();
   const week=h=>[0,1,2,3,4,5,6].map(i=>!!day(key(add(mon,i)))[h]);
   const cnt=h=>week(h).filter(Boolean).length;
@@ -759,7 +761,7 @@ function render(){
   const tcard=(p,l,none)=>l.length?l.map(x=>{const n=cnt('x-'+x.id);return[p,'',esc(x.t),t['x-'+x.id]?`오늘 했어요. 이번 주 ${n}일째`:n?`이번 주 ${n}일 했어요`:'오늘 하셨으면 눌러 주세요']}):[[p,none,'하고 싶은 것을 적어 보세요','적어 두면 한 날을 표시할 수 있어요']];
   put('board',[
    ['money','돈',[
-    left===ALL.length?['money','돈 흐름','내 돈, 몇 살까지 쓸 수 있을까요?','내 숫자를 넣으면 바로 계산해 드려요']:['money','돈 흐름',mfind(p),(gap<0?`이번 달 ${won(-gap)} 모자라요`:`이번 달 ${won(gap)} 남아요`)+ex],
+    left?['money','돈 흐름','내 돈, 몇 살까지 쓸 수 있을까요?',D.plan?`내 숫자 ${left}칸을 더 넣으면 내 결과가 나와요`:'내 숫자를 넣으면 바로 계산해 드려요']:['money','돈 흐름',mfind(p),(gap<0?`이번 달 ${won(-gap)} 모자라요`:`이번 달 ${won(gap)} 남아요`)+ex],
     ['house','부동산',...(hs.some(h=>!h.ex)?[`지켜보는 집 ${hs.length}곳`,'집값이 바뀌면 눌러서 고쳐 주세요']:['우리 집값, 얼마나 달라졌을까요?','집값을 적어 두고 부동산 소식도 보세요'])]]],
    ['heart','마음',[
     ['diary','나를 돌아보는 다이어리','지나온 삶을 차분히 돌아보고 싶다면',t.dia?`오늘 썼어요. 이번 주 ${cnt('dia')}일째`:cnt('dia')?`이번 주 ${cnt('dia')}일 썼어요`:'하루에 질문 하나, 떠오르는 대로 적어 보세요'],
@@ -772,10 +774,11 @@ function render(){
   ].map((g,i)=>`<section class="cat c${i+1}" id="cat${i+1}"><div><h2 tabindex="-1">${icon(g[0],i)}${g[1]}</h2><ul>${g[2].map(b=>`<li><a ${b[0][0]==='h'&&b[0][4]==='s'?`href="${b[0]}" target="_blank" rel="noopener" class="out"`:`href="#${b[0]}"`}>${b[1]?`<span>${b[1]}</span>`:''}<b>${b[2]}</b><small>${b[3]}</small></a></li>`).join('')}</ul><div class="tip" style="border-color:${CC[i]}"><p>${TIP[i][0]}</p><p><b>${TIP[i][1]}</b></p><p>${TIP[i][2]}</p></div></div></section>`).join(''));
 
   drawSteps();drawDates(T);drawWins(T);review(T);$('mine').hidden=!owner();if(owner()!==owned){owned=owner();queueMicrotask(()=>route())}
-  $('mhead').textContent=$('mtop').textContent=(left===ALL.length?'예시: ':'')+mfind(p);
-  put('nps',[60,62,64,67,69].map(s=>`<button data-s="${s}" aria-pressed="${s===p.start}">${s}세</button>`).join(''));
-  $('npsub').textContent=`${p.start}세부터 받으면 매달 약 ${won(p.nps*fac(p.start))} (지금 돈 가치로)`;
-  $('exnote').innerHTML=left?`<span class="tag">예시</span> 표시가 붙은 ${left}칸은 가짜 숫자예요. 칸을 눌러 내 숫자로 바꾸면 맨 위의 결과가 바로 달라집니다.`:'모두 내 숫자로 채웠습니다. 칸을 누르면 언제든 고칠 수 있어요.';
+  $('mhead').textContent=$('mtop').textContent=(left?'예시: ':'')+mfind(p);
+  put('nps',opts(p.n).map(s=>`<button data-s="${s}" aria-pressed="${s===p.start}">${s}세</button>`).join(''));
+  $('npsub').textContent=`${p.start}세부터 받으면 매달 약 ${won(p.nps*fac(p.start,p.n))} (지금 돈 가치로)`;
+  $('npage').textContent=$('npbase').textContent=p.n;
+  $('exnote').innerHTML=left?`<span class="tag">예시</span> 표시가 붙은 ${left}칸은 가짜 숫자예요. 칸을 눌러 내 숫자로 바꾸면 맨 위의 결과가 바로 달라집니다. 해당이 없으면 0을 적으세요.`:'모두 내 숫자로 채웠습니다. 칸을 누르면 언제든 고칠 수 있어요.';
   ALL.forEach(k=>{field('p-'+k,p[k].toLocaleString());$('x-'+k).hidden=D.plan?.[k]!==undefined});
   $('r-save').textContent='모아 둔 돈은 '+won(p.save)+'으로 계산합니다';
   const mx=Math.max(c.inn,c.out,1);
