@@ -325,8 +325,21 @@ p,.sub,.ans li{text-wrap:pretty}
 .pair b{font-size:22px}.pair small,.pair span{font-size:18px;font-weight:500}.pair small{color:#cfe663;font-weight:700}
 @media(max-width:860px){.hd>svg{--w:max(590px,74vw);width:var(--w);height:calc(var(--w)/2);left:calc(50% - var(--w)/2);bottom:calc(var(--w)*-.17)}.hero header{padding-bottom:84px}}
 @media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}}
+/* 첫 화면: 세 가지를 길 위의 세 지점으로 놓는다 */
+.hero .hd .in{padding-top:clamp(26px,4vw,52px)}.hero header{padding-bottom:0}.hero header #date{margin-top:10px;font-size:18px;font-weight:500;opacity:.8}
+.road{position:relative;height:214px;margin:26px 0 34px}.road>svg{position:absolute;inset:0;width:100%;height:210px;overflow:visible}
+.road path{vector-effect:non-scaling-stroke}.road>svg path{fill:none;stroke:url(#rd);stroke-width:8;stroke-linecap:round}
+.road ol{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;list-style:none}
+.road li{position:relative;padding-top:154px;color:#fff;font-size:19px;font-weight:600;line-height:1.4;text-align:center}.road li:nth-child(2){padding-top:124px}.road li:nth-child(3){padding-top:92px}
+.road li>b{position:absolute;left:50%;top:100px;translate:-50% 0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#ff8a6b;color:#0e2a33;font-size:21px;box-shadow:0 0 0 5px #0e2a33}
+.road li:nth-child(2)>b{top:70px;background:#6db8f7}.road li:nth-child(3)>b{top:8px;width:52px;height:66px;border-radius:0;background:none;box-shadow:none}
+.road li b svg{position:absolute;inset:0;width:52px;height:66px;fill:#cfe663}.road li b i{position:relative;font-style:normal;top:-7px;font-size:23px}
+.ask{margin-bottom:12px}.hero .hd+.in{padding-bottom:22px}
+.faq{display:flex;align-items:center;gap:12px;width:fit-content;min-height:56px;margin-left:auto;padding:6px 4px;color:#fff;font-size:21px;font-weight:700;text-decoration:none}.faq::after{content:"→";color:#cfe663;font-size:26px}.faq:hover{text-decoration:underline;text-underline-offset:6px}.faq:focus-visible{outline:3px solid #cfe663;outline-offset:3px;border-radius:8px}
+@media(min-width:861px){.hero .hd .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:40px;align-items:center}.road{margin:6px 0 40px}.road li{font-size:21px}}
 </style>
 </head>
+
 <body>
 <p id="wait" role="status" hidden>저장된 기록을 불러오는 중이에요. 잠시만 기다려 주세요.</p>
 
@@ -340,17 +353,13 @@ p,.sub,.ans li{text-wrap:pretty}
         <path id="hl" vector-effect="non-scaling-stroke" d="M-150 10C-160-70-70-105 10-100S165-70 170 5 95 100 5 98-140 80-150 10z"/>
         <path id="way" d="M-1400 470C-900 470-300 410 0 410 120 410 200 395 290 380S370 335 420 335 500 365 550 360 620 295 675 290 745 320 795 312 860 250 910 235 1080 215 1200 120 1700-160 2600-200"/>
       </defs>
-      <g id="hills" fill="none" stroke="#bfe3e6" stroke-opacity=".17" stroke-width="1.5"></g>
-      <use href="#way" fill="none" stroke="url(#rt)" stroke-width="34" stroke-linecap="round" opacity=".16"/>
-      <use href="#way" fill="none" stroke="url(#rt)" stroke-width="9" stroke-linecap="round"/>
-      <g fill="#0e2a33" stroke="#fff" stroke-width="6"><circle cx="290" cy="380" r="12"/><circle cx="420" cy="335" r="12"/><circle cx="550" cy="360" r="12"/><circle cx="675" cy="290" r="12"/><circle cx="795" cy="312" r="12"/></g>
-      <path d="M910 235C880 196 866 178 866 156a44 44 0 0 1 88 0C954 178 940 196 910 235z" fill="#cfe663"/><circle cx="910" cy="156" r="17" fill="#0e2a33"/>
+      <g id="hills" fill="none" stroke="#bfe3e6" stroke-opacity=".09" stroke-width="1.5"></g>
     </svg>
     <div class="in" style="padding-inline:max(5vw,18px);max-width:1240px">
-      <header><h1><span class="mid">내가 나로 살아가는 미래 설계</span> <span>퇴직 후의 고민,<br>스스로 답을 찾는 곳</span></h1><p id="date"></p><p class="lead">여기서는 이 세 가지를 합니다.<br>가입 없이 무료입니다.</p><ol class="steps"><li><b>1</b>지금 나의 고민을 고르고</li><li><b>2</b>먼저 할 일을 해 보고</li><li><b>3</b>나를 점검합니다</li></ol></header></div></div>
+      <header><h1><span class="mid">내가 나로 살아가는 미래 설계</span> <span>퇴직 후의 고민,<br>스스로 답을 찾는 곳</span></h1><p id="date"></p></header><div class="road"><svg viewBox="0 0 600 210" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="rd" gradientUnits="userSpaceOnUse" x1="-20" y1="0" x2="620" y2="0"><stop stop-color="#ff8a6b" stop-opacity="0"/><stop offset=".12" stop-color="#ff8a6b"/><stop offset=".34" stop-color="#f79ac0"/><stop offset=".52" stop-color="#6db8f7"/><stop offset=".72" stop-color="#5fd3b3"/><stop offset=".86" stop-color="#cfe663"/></linearGradient></defs><path d="M-20 142C30 142 60 128 100 122 180 110 220 104 300 92 380 80 430 86 500 74 570 62 590 34 660 10 760-26 1000-60 1500-140"/></svg><ol><li><b>1</b>고민을<br>고르고</li><li><b>2</b>할 일을<br>해 보고</li><li><b><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M26 66C10 46 0 38 0 26a26 26 0 0 1 52 0C52 38 42 46 26 66z"/></svg><i>3</i></b>나를<br>점검합니다</li></ol></div></div></div>
     <div class="in" style="padding-inline:max(5vw,18px);max-width:1240px">
-      <div class="ask" id="ask"><h2>어떤 고민이 있으세요?</h2><p class="sub">다 하지 않아도 됩니다. 오늘은 고민 하나만 골라 보세요.</p><button id="resume" hidden></button><div class="pick" id="pick"><div id="asks" aria-live="polite"></div></div><p class="sub" id="asof" style="margin:0" hidden>2026년 12월에 확인한 내용입니다. 제도는 바뀔 수 있으니 정확한 기준과 금액은 연결된 곳에서 확인하세요.</p></div>
-      <p class="more">위의 고민을 더 자세히 알고 싶다면<br>아래 자주 묻는 <span style="white-space:nowrap">질문(FAQ)을</span> 참고하세요.</p><div class="pair"><a href="https://chamna1.github.io/retirement-webbook/" target="_blank" rel="noopener"><small>더 자세한 정보</small><b>자주 묻는 질문(FAQ)</b><span>퇴직 고민 130가지의 답을 찾아봅니다.</span></a><div><small>지금 이곳</small><b>자기관리 도구</b><span>고민을 고르고, 할 일을 표시합니다.</span></div></div>
+      <div class="ask" id="ask"><h2>어떤 고민이 있으세요?</h2><p class="sub">오늘은 하나만 골라 보세요.</p><button id="resume" hidden></button><div class="pick" id="pick"><div id="asks" aria-live="polite"></div></div><p class="sub" id="asof" style="margin:0" hidden>2026년 12월에 확인한 내용입니다. 제도는 바뀔 수 있으니 정확한 기준과 금액은 연결된 곳에서 확인하세요.</p></div>
+      <a class="faq" href="https://chamna1.github.io/retirement-webbook/" target="_blank" rel="noopener">자주 묻는 질문(FAQ)</a>
     </div>
   </div>
   <div class="band" id="dates"><div class="in"><div id="dform"><h2 tabindex="-1">놓치면 안 되는 날짜</h2><p class="sub">퇴직금, 건강보험, 실업급여는 기한이 있어요. 퇴직일을 넣으면 마감 날짜를 알려 드려요.</p><label>퇴직일 (예정일도 괜찮아요)<input type="date" id="ret" min="2000-01-01" max="2099-12-31"></label><p class="sub" id="dhint" hidden>날짜 칸을 다시 누르면 고칠 수 있어요.</p></div><div id="due" aria-live="polite"></div></div></div>
