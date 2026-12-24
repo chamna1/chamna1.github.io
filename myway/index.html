@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퇴직 후의 고민, 스스로 답을 찾는 곳</title>
+<meta name="description" content="퇴직하고 마음에 걸리는 돈, 마음, 건강, 일을 스스로 묻고 답하며 정리하는 무료 도구입니다. 가입 없이 바로 씁니다.">
+<link rel="canonical" href="https://chamna1.github.io/myway/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="퇴직 후의 고민, 스스로 답을 찾는 곳">
+<meta property="og:description" content="퇴직하고 마음에 걸리는 돈, 마음, 건강, 일을 스스로 묻고 답하며 정리하는 무료 도구입니다. 가입 없이 바로 씁니다.">
+<meta property="og:url" content="https://chamna1.github.io/myway/">
+<meta property="og:image" content="https://chamna1.github.io/myway/share.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#101d23);--ink:light-dark(#13262d,#edf3f2);--sub:light-dark(#30444c,#cbd8da);
+--deep:light-dark(#0e2a33,#12303a);--peach:light-dark(#f2f4f3,#18262d);--mist:light-dark(#e4ecec,#1b323a);--sun:light-dark(#ffd08f,#4a3a1e);
+--acc:light-dark(#a32e0d,#ff8f66);--onacc:light-dark(#fff,#2a0d03);--line:light-dark(#b9c8cb,#3b525a);--field:light-dark(#fff,#0a151a);
+--ground:light-dark(#f2f4f3,#0b151a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:450 20px/1.65 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.005em;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,p{margin:0}
+h1,h2{text-wrap:balance;font-weight:800;line-height:1.25;letter-spacing:-.035em}
+h1{font-size:clamp(40px,6.4vw,60px);line-height:1.12}h2{font-size:clamp(27px,3.6vw,34px)}h3{font-size:22px;font-weight:700;line-height:1.4;letter-spacing:-.025em}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:4px solid var(--acc);outline-offset:3px}
+[hidden]{display:none!important}
+.band{padding:clamp(28px,4vw,52px) max(5vw,18px)}
+.in{max-width:1160px;margin-inline:auto}
+.sub{color:var(--sub);font-size:19px}
+.tag{display:inline-block;background:var(--sun);border-radius:6px;padding:0 8px;font-size:17px;font-weight:500;vertical-align:middle}
+
+.hero{position:relative;background:linear-gradient(140deg,#0b222a,#164550);overflow:hidden}
+.hero>svg{position:absolute;left:0;top:-50px;width:100%;height:632px;overflow:visible}
+@media(max-width:1099px){.hero>svg{top:10px}}
+.hero .in{position:relative;padding:clamp(28px,5vw,56px) 0 28px}
+.hero header{min-height:calc(clamp(210px,27vw,300px) + 50px);color:#fff}
+.hero header p{font-size:22px;font-weight:500;margin-top:8px}
+.today{color:#fff}
+.today p{font-size:22px;font-weight:500;margin-bottom:14px}
+.checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.checks button{display:flex;align-items:center;gap:12px;min-height:76px;padding:12px 16px;border:2px solid #ffffffb0;border-radius:14px;background:#0a2c36;color:#fff;font-size:22px;font-weight:700;text-align:left}
+.ic{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:14px;color:#0e2a33}
+.ic svg{width:27px;height:27px}
+.checks button:hover{background:#1d5562}
+.cat{scroll-margin-top:-110px}blockquote{white-space:pre-line}.cat h2:focus{outline:none}
+
+.cat{padding:clamp(34px,4vw,54px) max(5vw,18px)}
+.cat>div{max-width:1160px;margin-inline:auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px 32px}
+.cat h2{display:flex;align-items:center;gap:12px;align-self:start;font-size:clamp(30px,3.6vw,38px)}
+.cat ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cat li:only-child{grid-column:1/-1}
+.cat a{display:grid;gap:6px;height:100%;align-content:start;padding:22px 52px 22px 24px;border-radius:20px;background:var(--bg);color:var(--ink);text-decoration:none;position:relative}
+.cat a::after{content:"→";position:absolute;right:22px;top:20px;font-weight:700;font-size:23px}
+.cat a:hover{box-shadow:0 0 0 3px var(--acc)}
+.cat a>span{font-weight:600;font-size:20px;color:var(--sub)}
+.cat b{font-size:25px;font-weight:800;line-height:1.32;letter-spacing:-.035em;text-wrap:balance}
+.cat small{font-size:19px;line-height:1.5;color:var(--sub)}
+.cat .tag{color:var(--ink)}
+#board{background:var(--ground);padding-block:clamp(18px,3vw,40px)}.cat{padding-block:clamp(18px,2.2vw,28px)}
+.cat h2 .ic{width:52px;height:52px;border-radius:16px}
+.cat a{box-shadow:0 1px 2px #0e2a3314,0 6px 20px #0e2a330d}
+
+.top{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:10px max(5vw,18px)}
+.top .in{display:flex;align-items:center;gap:18px}
+.top a{display:inline-flex;align-items:center;min-height:52px;padding:0 20px;border-radius:12px;background:#fff;color:#123f4b;font-weight:700;text-decoration:none;flex:none}
+.top h1{font-size:clamp(22px,4vw,30px)}
+#mtop{font-size:20px;font-weight:700;line-height:1.35;color:#ffd9ae}.read{font-size:20px;font-weight:700;color:var(--acc)}.read:empty{display:none}
+.peach{background:var(--peach)}.mist{background:var(--mist)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,60px)}
+.stackv{display:grid;gap:18px;align-content:start}
+
+.btn{min-height:56px;padding:10px 24px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font-weight:700;font-size:21px}
+.btn2{min-height:48px;padding:6px 16px;border:2px solid var(--line);border-radius:10px;background:var(--field);font-weight:500;font-size:19px}
+label{display:grid;gap:4px;font-weight:500}
+input,select,textarea{width:100%;min-height:54px;padding:8px 14px;border:2px solid var(--line);border-radius:10px;background:var(--field);font-size:21px}
+textarea{min-height:92px;resize:vertical}
+.nums{display:grid;gap:10px}
+.nums label{grid-template-columns:minmax(0,1fr) 150px 46px;align-items:center;gap:10px}
+.nums input{text-align:right;font-weight:700}
+.nums u{text-decoration:none;font-size:19px;color:var(--sub)}
+.bar{display:grid;gap:4px;margin-top:14px}
+.bar div{height:34px;border-radius:6px;background:var(--deep);min-width:3px}
+.bar.out div{background:var(--acc)}
+.bar p{display:flex;justify-content:space-between;gap:12px;font-weight:500}.bar b{font-size:23px}
+.seg{display:flex;flex-wrap:wrap;gap:10px;border:0;margin:0;padding:0}
+.seg legend{font-weight:700;margin-bottom:8px;padding:0}
+.seg button{min-height:54px;padding:6px 18px;border:2px solid var(--line);border-radius:10px;background:var(--field);font-weight:700}
+.seg button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:light-dark(#123f4b,#fff)}
+#chart{display:block;width:100%;height:290px;touch-action:pan-y}
+#chart text{font-size:18px;fill:var(--ink)}
+.list{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.list li{padding:18px 0;border-top:2px solid var(--line);display:grid;gap:8px}
+.list li:last-child{border-bottom:2px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.row>:first-child{flex:1 1 220px}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.links a{display:grid;padding:16px 18px;border-radius:12px;background:var(--bg);text-decoration:none;font-weight:700;font-size:21px;min-height:84px}
+.links small{font-weight:400;font-size:18px;color:var(--sub)}
+form{display:grid;gap:14px}
+details summary{min-height:48px;cursor:pointer;font-weight:700;display:list-item;padding-top:8px}
+
+.calm{background:var(--deep);color:#fff;text-align:center}
+.calm .in{display:grid;justify-items:center;gap:22px}
+.calm .seg{justify-content:center}.calm .seg button{background:transparent;border-color:#ffffff90;color:#fff}
+.calm .seg button[aria-pressed=true]{background:#fff;color:#123f4b}
+.orb{width:min(280px,72vw);aspect-ratio:1;display:grid;place-items:center;position:relative}
+.orb::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#ffd9ae,#f0905f);transform:scale(.82)}
+.run .orb::before{animation:br 8s ease-in-out infinite}
+@keyframes br{0%,100%{transform:scale(.72)}50%{transform:scale(1)}}
+.orb div{position:relative;color:#2b1a1a}.orb b{display:block;font-size:50px;line-height:1.1;font-variant-numeric:tabular-nums}
+.calm .btn{background:#ffd9ae;color:#2b1a1a;min-width:210px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}
+.cal button{aspect-ratio:1;min-height:44px;width:100%;padding:0;border:0;border-radius:50%;background:var(--mist);font-weight:500}
+.cal button[aria-pressed=true]{background:var(--acc);color:var(--onacc);font-weight:700}
+.cal button:disabled{background:none;color:var(--sub);cursor:default}
+.cal .now{box-shadow:0 0 0 3px var(--ink)}
+.week{display:flex;gap:5px}
+.week i{flex:0 0 34px;height:34px;border-radius:50%;background:var(--mist);display:grid;place-items:center;font-style:normal;font-size:17px}
+.week i.on{background:var(--acc);color:var(--onacc);font-weight:700}
+.done h3{text-decoration:line-through;color:var(--sub)}
+blockquote{margin:0;padding:20px;background:var(--bg);border-radius:12px}
+footer{background:var(--mist)}
+#wait{background:var(--sun);color:var(--ink);padding:12px max(5vw,18px);font-weight:500}
+#toast{position:fixed;left:50%;bottom:22px;translate:-50% 0;z-index:9;display:flex;gap:16px;align-items:center;background:#13262d;color:#fff;border:2px solid #fff;border-radius:14px;padding:10px 18px;width:max-content;max-width:calc(100vw - 32px)}
+#toast button{min-height:44px;border:0;border-radius:8px;background:#ffd9ae;color:#13262d;font-weight:700;padding:4px 14px;flex:none}
+@media(max-width:860px){.hero>svg{--w:max(590px,74vw);width:var(--w);height:calc(var(--w)/2);left:calc(50% - var(--w)/2);top:34px}.hero header{min-height:calc(clamp(210px,27vw,300px) + 6px)}.two{grid-template-columns:minmax(0,1fr)}.checks{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cat>div,.cat ul{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.checks button{padding:10px;gap:9px;font-size:clamp(17px,5.1vw,20px)}.nums label{grid-template-columns:minmax(0,1fr) 112px 40px}#f-base label{grid-template-columns:minmax(0,1fr) 142px 36px}.links{grid-template-columns:minmax(0,1fr)}}
+/* 분류마다 조언 */
+.tip{grid-column:-2/-1;padding:4px 0 4px 20px;border-left:5px solid;display:grid;gap:4px;font-size:20px;line-height:1.55}
+.tip p{margin:0;text-wrap:pretty}.cat .tip b{font-size:22px;font-weight:700;letter-spacing:-.025em}
+.ref .links a{background:var(--peach)}#mine a{font-weight:700;color:var(--acc)}
+/* 돌아보기 */
+.rvhome{background:var(--mist)}.rvhome .in{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px 40px;align-items:center}
+.rvhome .in.one{grid-template-columns:minmax(0,1fr)}.rvhome .stackv{gap:12px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 26px;border-radius:12px;background:var(--acc);color:var(--onacc);font-weight:700;font-size:21px;text-decoration:none;justify-self:start}
+.radar{display:block;width:100%;max-width:440px;margin-inline:auto}.radar text{fill:var(--ink);font-size:19px;font-weight:700}
+.rq{padding:16px 0;border-top:1px solid var(--line)}.rq p{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:10px}
+.rq .ic{width:40px;height:40px;border-radius:12px}.rq .ic svg{width:24px;height:24px}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.five button{min-height:54px;padding:0;border:2px solid var(--line);border-radius:12px;background:var(--field);font-weight:700;font-size:21px}
+.five button[aria-pressed=true]{background:var(--c);border-color:var(--ink);color:#0e2a33}
+.fb{display:grid;gap:10px;margin:0;padding:0;list-style:none}.fb a{font-weight:700;color:var(--acc)}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center;font-size:18px;color:var(--sub)}
+.key span::before{content:"";display:inline-block;width:26px;border-top:4px solid var(--acc);vertical-align:middle;margin-right:8px}.key span+span::before{border-top:3px dashed var(--sub)}
+.rec{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(28px,4vw,60px)}
+.rec b{font-weight:700}.rec div{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:8px 0 4px}.rec i{height:20px;border-radius:6px;background:var(--bg);border:2px solid var(--line)}.rec i.on{background:var(--c);border-color:var(--c)}
+@media(max-width:860px){.rvhome .in,.rec{grid-template-columns:minmax(0,1fr)}}
+/* 상담 버튼 */
+.chat{display:flex;align-items:center;justify-content:center;gap:12px;min-height:66px;padding:12px 26px;border-radius:18px;background:#fee500;color:#191600;font-size:22px;font-weight:800;letter-spacing:-.03em;text-decoration:none;text-align:center}
+.chat svg{width:28px;height:28px;flex:none}.chat:hover{background:#ffee4d}.today .chat{margin-top:14px}
+.talkband{background:var(--deep);color:#fff}.talkband .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}.talkband p{margin-top:8px}.talkband .in>div{flex:1 1 320px}
+@media(max-width:600px){.talkband .chat{width:100%}.chat{padding-inline:14px;font-size:clamp(17px,5.1vw,21px)}}
+/* 보기 좋게 다듬은 부분 */
+.hero h1{font-size:clamp(24px,7.7vw,52px);line-height:1.18}.hero h1 span{display:block}.hero h1 .mid{font-size:.8em;font-weight:700;margin-block:.12em .16em;color:#cfe6e8}
+.hero header p{font-weight:600}.today p{font-weight:600}
+.checks button{border:0;border-radius:18px;min-height:78px;background:#ffffff1a;box-shadow:inset 0 0 0 1px #ffffff2e}
+
+.tag{border-radius:99px;padding:1px 10px;font-size:17px;font-weight:600}
+.peach .tag{background:light-dark(#ffd08f,#5a4622)}
+.top .in{min-height:56px}.top a{min-height:48px;border-radius:99px;font-size:20px;padding:0 18px}
+.top h1{font-size:24px;letter-spacing:-.03em}#mtop{font-size:18px;font-weight:600;white-space:nowrap}
+.band{padding-block:clamp(38px,5vw,64px)}.sub{line-height:1.55}
+h2+.sub{margin-top:8px}.stackv>h2+.sub{margin-top:-8px}
+.btn{border-radius:14px;font-size:20px;min-height:58px;padding-inline:28px}
+.btn2{border:0;border-radius:99px;padding-inline:18px;font-weight:600;background:var(--mist)}.peach .btn2{background:var(--peach)}
+input,select,textarea{border-width:1.5px;border-radius:14px}label{gap:8px;font-weight:600}
+.nums{gap:0}.nums label{padding-block:9px;border-bottom:1px solid var(--line)}.nums label:last-child{border-bottom:0}
+.nums input{min-height:50px;font-size:22px;padding-inline:10px}#c-url{font-size:19px}
+.bar div{height:22px;border-radius:99px}.bar p{align-items:baseline}.bar b{font-size:25px;font-weight:800}
+.seg button{border-width:1.5px;border-radius:14px}
+#nps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;width:min(100%,520px)}#nps button{padding-inline:4px}
+.list li{border-top-width:1px;padding-block:20px}.list li:last-child{border-bottom:0}
+.peach .list{gap:12px}.peach .list li{background:var(--bg);border:0;border-radius:18px;padding:20px}
+.peach form{background:var(--bg);border-radius:18px;padding:24px 20px}
+.peach{--field:var(--bg)}
+.links a{border-radius:18px;padding:18px 20px;align-content:center;font-size:20px;font-weight:700}.links small{margin-top:2px}
+blockquote{border-radius:18px;padding:24px}
+.orb b{font-weight:800;font-size:56px;letter-spacing:-.04em}
+.cal{max-width:460px;gap:7px}.cal button{font-weight:600}
+.week i{flex-basis:36px;height:36px;font-weight:600}
+.trk .row>.week{flex:1 0 min(290px,100%)}.trk .row>h3{flex-basis:120px}.trk .btn2[data-h]{background:var(--deep);color:#fff;box-shadow:inset 0 0 0 1.5px light-dark(transparent,#ffffff80)}#toast{border:0;border-radius:18px;box-shadow:0 8px 28px #0006}
+@media(max-width:350px){.hero>svg{--w:535px;top:46px}.ic{width:38px;height:38px}.ic svg{width:23px;height:23px}.checks button{padding:8px;gap:7px}}
+@media(max-width:420px){.top .in{gap:12px}.top a{padding:0 14px;font-size:19px}#mtop{font-size:17px;letter-spacing:-.04em;white-space:normal}.top h1{font-size:23px}}
+@media(prefers-reduced-motion:reduce){.run .orb::before{animation:none}}
+/* 고민 고르기 */
+.ask{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(20px,3vw,32px) clamp(16px,3vw,32px);margin-bottom:28px;display:grid;gap:14px}
+.ask .sub{margin-top:-6px}
+#asks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+#asks>div{display:grid;gap:12px}
+#asks details{background:var(--peach);border-radius:16px}
+#asks summary{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 14px;font-size:20px;line-height:1.35;list-style:none}
+#asks summary::-webkit-details-marker{display:none}
+#asks summary::after{content:"+";margin-left:auto;font-size:26px;line-height:1;color:var(--acc)}#asks details[open] summary::after{content:"–"}
+#asks summary .ic{width:38px;height:38px;border-radius:12px}#asks summary .ic svg{width:23px;height:23px}
+.ans{padding:4px 18px 20px;display:grid;gap:12px}.ans>b{font-size:22px;line-height:1.45;letter-spacing:-.025em}
+.ans ol{margin:0;padding-left:1.4em;display:grid;gap:4px}
+.ans .due{background:var(--sun);border-radius:12px;padding:10px 14px;font-size:20px}
+.ans div{display:flex;flex-wrap:wrap;gap:10px}
+.ans a{display:inline-flex;align-items:center;min-height:50px;padding:6px 18px;border-radius:12px;background:var(--deep);color:#fff;font-size:20px;font-weight:700;text-decoration:none}
+.ans a.tel{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+@media(max-width:860px){#asks{grid-template-columns:minmax(0,1fr)}}
+/* 첫 화면 순서 */
+.hero header .why{font-size:clamp(23px,6.4vw,34px);font-weight:800;line-height:1.35;letter-spacing:-.035em;margin-top:0}
+.hero h1{font-size:clamp(21px,6vw,34px)}
+.hero header{min-height:0;padding-bottom:clamp(130px,17vw,190px)}
+.hero header #date{font-size:19px;opacity:.85}
+.hero>svg{top:clamp(40px,8vw,60px)}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pick>button{display:flex;align-items:center;gap:12px;min-height:72px;padding:10px 14px;border:2px solid transparent;border-radius:16px;background:var(--peach);font-size:21px;font-weight:700;text-align:left}
+.pick>button[aria-pressed=true]{border-color:var(--ink);background:var(--mist)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;color:#fff}
+.steps li{display:flex;gap:12px;align-items:center;font-weight:600;line-height:1.4}
+.steps b{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#cfe663;color:#0e2a33}
+#asks{grid-template-columns:minmax(0,1fr)}
+.rechead{background:var(--ground);padding:clamp(34px,4vw,54px) max(5vw,18px) 0}
+@media(max-width:860px){.pick{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.hero>svg{top:92px}}
+@media(max-width:420px){.pick>button{padding:8px 10px;gap:9px;font-size:clamp(17px,5vw,20px)}}
+.hero header .why{color:#cfe663;margin-top:clamp(12px,2vw,18px)}
+#asks:not(:empty){margin-top:2px}.rec-go{display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 16px;border:1.5px solid var(--line);border-radius:16px;background:var(--bg);font-size:20px;font-weight:700}
+@media(max-width:420px){.pick .ic{width:38px;height:38px;border-radius:12px}.pick .ic svg{width:23px;height:23px}.pick>button{white-space:nowrap}}
+@media(max-width:350px){.pick>button{font-size:18px;gap:6px;padding:8px}.pick .ic{width:32px;height:32px}}
+.hero h1{font-size:clamp(27px,7.8vw,42px);line-height:1.3;color:#cfe663}.hero h1 .mid{font-size:clamp(17px,4.8vw,24px);margin-bottom:.45em}
+#asks{grid-column:1/-1}#asks:empty{display:none}#asks:not(:empty){margin:0 0 6px}
+/* 깔끔하게 정리 */
+.hero h1{letter-spacing:.005em}.hero h1 .mid{letter-spacing:-.01em}
+p,.sub,.ans li{text-wrap:pretty}
+#asks:not(:empty){gap:0;border-radius:18px;background:var(--peach);overflow:clip}
+#asks details{background:none;border-radius:0;border-bottom:1px solid var(--line)}
+#asks summary{min-height:66px;padding:12px 18px;font-weight:700;letter-spacing:-.025em}
+#asks summary .ic{display:none}
+#asks summary::after,#asks details[open] summary::after{flex:none;width:24px;text-align:center;font-weight:500}
+#asks summary:focus-visible,.rec-go:focus-visible{outline-offset:-4px}
+.ans{padding:2px 18px 24px;gap:14px}.ans ol{gap:6px}.ans li::marker{font-weight:700;color:var(--sub)}
+.ans .due{background:color-mix(in srgb,var(--sun) 42%,var(--bg));border-radius:14px;padding:12px 16px}
+.ans .sub{margin:0}
+.rec-go{border:0;border-radius:0;background:none;min-height:60px;width:100%}
+.tip{border-left-width:4px;padding-block:2px;font-size:19px}
+#asof{font-size:18px}
+@media(max-width:420px){#rlinks{gap:0;border-radius:18px;background:var(--peach);overflow:clip}#rlinks a{background:none;border-radius:0;padding:14px 20px}#rlinks a+a{border-top:1px solid var(--line)}}
+/* 할 일 표시 */
+.ans ol{list-style:none;padding:0;gap:2px;margin-inline:-8px}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;min-height:52px;padding:10px 8px;border:0;border-radius:12px;background:none;color:inherit;font:inherit;line-height:1.55;text-align:left;text-wrap:pretty}
+.ck i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid var(--sub);background:var(--bg);font-style:normal;font-size:18px;font-weight:700;line-height:1}
+.ck[aria-checked=true]{color:var(--sub)}.ck[aria-checked=true] i{background:#5fd3b3;border-color:#5fd3b3;color:#0e2a33}
+#asks summary small{display:block;font-size:18px;font-weight:600;color:var(--sub);letter-spacing:-.01em}#asks summary small:empty{display:none}
+#resume{display:flex;align-items:center;gap:12px;width:100%;min-height:68px;padding:12px 18px;border:0;border-radius:16px;background:var(--deep);color:#fff;font-size:20px;font-weight:700;line-height:1.4;text-align:left}
+#resume[hidden]{display:none}#resume small{display:block;font-size:18px;font-weight:500;opacity:.85}#resume::after{content:"→";margin-left:auto;font-size:23px}
+@media(hover:hover){.ck:hover{background:var(--mist)}}
+/* 내가 해낸 일 */
+#winhome:empty{display:none}#winhome{background:var(--bg);padding:clamp(28px,4vw,48px) max(5vw,18px)}
+.winbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:14px 40px;align-items:center;max-width:1160px;margin-inline:auto;color:var(--ink);text-decoration:none}
+.winbar b{display:block;font-size:clamp(27px,3.6vw,34px);font-weight:800;line-height:1.3;letter-spacing:-.035em}.winbar small{display:block;font-size:19px;color:var(--sub);line-height:1.55}
+.winbar u{display:inline-block;margin-top:8px;font-weight:700;color:var(--acc);text-underline-offset:5px}
+.road{display:block;width:100%;height:auto}.road text{font-size:17px;font-weight:800;fill:#0e2a33;text-anchor:middle}
+.wcat{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.wcat li{display:grid;justify-items:center;gap:4px;padding:14px 4px 12px;border-radius:16px;background:var(--peach);font-size:19px;font-weight:600;line-height:1.35}.wcat b{font-size:23px;font-weight:800}.wcat .no{color:var(--sub)}.wcat .no .ic{filter:grayscale(1);opacity:.45}
+.mon{border-top:1px solid var(--line)}.mon:last-child{border-bottom:1px solid var(--line)}
+.mon summary{display:flex;align-items:center;gap:10px;min-height:66px;padding:10px 0;font-size:23px;font-weight:800;letter-spacing:-.03em;list-style:none;cursor:pointer}.mon summary::-webkit-details-marker{display:none}.mon summary small{font-size:19px;font-weight:500;color:var(--sub);letter-spacing:0}
+.mon summary::after{content:"+";margin-left:auto;width:24px;text-align:center;font-size:26px;font-weight:500;color:var(--acc)}.mon[open] summary::after{content:"–"}
+.days{list-style:none;margin:0;padding:6px 0 22px}
+.days>li{position:relative;padding:0 0 26px 40px}.days>li::before{content:"";position:absolute;left:11px;top:16px;bottom:-16px;width:6px;border-radius:6px;background:linear-gradient(var(--c),var(--n))}.days>li:last-child{padding-bottom:0}.days>li:last-child::before{display:none}
+.days>li::after{content:"";position:absolute;left:3px;top:4px;width:22px;height:22px;border-radius:50%;box-sizing:border-box;border:5px solid var(--c);background:var(--bg)}
+.days h3{margin-bottom:4px}.days p{margin:0 0 4px}.days span{color:var(--sub);font-size:18px;font-weight:600;margin-right:8px}.days q{display:block;quotes:none;margin:6px 0 8px;padding:12px 16px;border-radius:14px;background:var(--mist);white-space:pre-line;overflow-wrap:anywhere}
+.days .btn2{min-height:44px;margin-left:8px}
+@media(max-width:860px){.winbar{grid-template-columns:minmax(0,1fr)}.wcat{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 놓치면 안 되는 날짜 */
+#dates{background:var(--bg)}#dates .in{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:22px 48px;align-items:start}#dates.fold{padding-block:22px}#dates.fold .in{grid-template-columns:minmax(0,1fr)}
+#dform[hidden],#due:empty{display:none}#dates .sub{margin-top:8px}#dates label{display:grid;gap:8px;margin-top:18px}#ret{min-height:60px;font-weight:700}
+#due ul{list-style:none;margin:0 0 16px;padding:0;border-radius:18px;background:var(--peach);overflow:clip}#due li+li{border-top:1px solid var(--line)}
+#due summary{display:flex;align-items:center;gap:12px;padding:14px 18px;list-style:none;cursor:pointer}#due summary::-webkit-details-marker{display:none}#due summary:focus-visible{outline-offset:-4px}
+#due summary::after{content:"+";flex:none;margin-left:auto;width:24px;text-align:center;font-size:26px;color:var(--acc)}#due details[open] summary::after{content:"–"}
+#due small{display:block;font-size:19px;font-weight:600;color:var(--sub);line-height:1.45}#due b{font-size:23px;font-weight:800;letter-spacing:-.035em;line-height:1.4;margin-right:10px}#due strong{color:var(--acc);font-weight:700;font-size:20px;white-space:nowrap}#due .past b,#due .past strong{color:var(--sub)}
+#due details>div{padding:0 18px 20px}#due p{margin:0 0 12px}
+#due .act{display:inline-flex;align-items:center;min-height:50px;padding:6px 18px;border:0;border-radius:12px;background:var(--deep);color:#fff;font-size:20px;font-weight:700;text-decoration:none}
+.near{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:16px 18px;border-radius:18px;background:var(--peach)}.near b{display:block}.near .btn2{flex:none;min-height:50px}
+#dates+#winhome{border-top:1px solid var(--line)}
+@media(max-width:860px){#dates .in{grid-template-columns:minmax(0,1fr)}}
+/* 참고 정보: 두 줄로 짧게 */
+#rlinks a{min-height:64px;padding:12px 16px}
+@media(max-width:860px){.ref{padding-block:30px}.ref .stackv{gap:14px}#rlinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;border-radius:0;background:none}#rlinks a,#rlinks a+a{border:0;border-radius:14px;background:var(--peach);padding:10px 14px;font-size:20px;line-height:1.4;align-content:start}#rlinks a:first-child{grid-column:1/-1}#rlinks small{line-height:1.4}}
+#due b{white-space:nowrap}@media(max-width:350px){#due b{font-size:21px}}.near b{white-space:normal!important}
+/* 적은 글 고치기 */
+.edf{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:10px;padding:0;background:none}.peach .list .edf,.peach .edf{padding:0;background:none}
+.edf input,.edf textarea{grid-column:1/-1;min-height:56px}.edf textarea{min-height:110px;line-height:1.5}.edf .btn2{margin:0;min-height:50px}.edf .ok{background:var(--acc)!important;color:var(--onacc)}
+.days .edf{margin:6px 0 10px}
+.trk [data-ed],.list [data-ed]{flex:none!important}
+/* 기록하기와 해낸 일을 한 덩어리로 */
+#winhome,#dates+#winhome{background:var(--ground);border:0;padding-block:22px 6px}.winbar{padding:22px 24px;border-radius:20px;background:var(--bg);box-shadow:0 1px 2px #0e2a3314,0 6px 20px #0e2a330d}.winbar:hover{box-shadow:0 0 0 3px var(--acc)}
+/* 처음 보는 사람 눈으로 고친 것 */
+.rq .ends{display:flex;justify-content:space-between;margin:6px 2px 0;font-size:18px;font-weight:400;line-height:1.4;color:var(--sub)}
+@media(max-width:860px){.cat .tip p:nth-child(3){display:none}
+#cat3 ul:has(li+li),#cat4 ul:has(li+li),#cat6 ul:has(li+li){grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#cat3 li:not(:only-child) a,#cat4 li:not(:only-child) a,#cat6 li:not(:only-child) a{padding:18px 16px}
+#cat3 li:not(:only-child) a::after,#cat4 li:not(:only-child) a::after,#cat6 li:not(:only-child) a::after{display:none}
+#cat3 b,#cat4 b,#cat6 b{font-size:23px;overflow-wrap:anywhere}}
+/* 이번 주 표시는 누르는 버튼이 아니라는 것이 보이게 */
+.week{align-items:center}.week::before{content:"이번 주";font-size:18px;color:var(--sub);margin-right:5px;white-space:nowrap}
+.week i,.trk .week i{flex:0 0 29px;height:29px;font-size:17px;background:none;color:var(--sub);box-shadow:inset 0 0 0 1px var(--line)}.week i.on,.trk .week i.on{background:var(--acc);color:var(--onacc);box-shadow:none}
+.cat a.out::after{content:"↗"}#mlinks a:only-child{grid-column:1/-1}#mlinks a{min-height:76px;position:relative;padding-right:48px}#mlinks a::after{content:"↗";position:absolute;right:18px;top:16px;font-weight:700;font-size:22px}
+.tap a{display:inline-flex;align-items:center;min-height:48px;padding-right:16px}
+/* 다이어리와 명상 */
+#d-text{min-height:190px;line-height:1.6}#dform2 h2{margin:4px 0 14px;text-wrap:balance}#dlist h3{line-height:1.4}
+@media(max-width:860px){#mlinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#mlinks a{padding:16px;align-content:start}#mlinks a::after{display:none}}
+/* 50~70대가 보기 편하게: 설명 글은 진하게, 누르는 자리는 넉넉하게 */
+.sub,small,.links small,.cat small{font-weight:500}
+.btn2,.ans a,#due .act{min-height:52px}input,select{min-height:56px}
+.week{flex-wrap:wrap;gap:6px}.week i,.trk .week i{flex:0 0 34px;height:34px;font-size:17px;font-weight:600}
+@media(max-width:420px){.week::before{flex-basis:100%}}
+</style>
+</head>
+<body>
+<p id="wait" role="status" hidden>저장된 기록을 불러오는 중이에요. 잠시만 기다려 주세요.</p>
+
+<main id="app">
+<!-- 처음 화면 -->
+<section data-v="home">
+  <div class="hero">
+    <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+      <defs>
+        <linearGradient id="rt" gradientUnits="userSpaceOnUse" x1="290" y1="0" x2="910" y2="0"><stop stop-color="#ff8a6b"/><stop offset=".2" stop-color="#f79ac0"/><stop offset=".4" stop-color="#5fd3b3"/><stop offset=".6" stop-color="#6db8f7"/><stop offset=".8" stop-color="#ffc94d"/><stop offset="1" stop-color="#cfe663"/></linearGradient>
+        <path id="hl" vector-effect="non-scaling-stroke" d="M-150 10C-160-70-70-105 10-100S165-70 170 5 95 100 5 98-140 80-150 10z"/>
+        <path id="way" d="M-1400 470C-900 470-300 410 0 410 120 410 200 395 290 380S370 335 420 335 500 365 550 360 620 295 675 290 745 320 795 312 860 250 910 235 1080 215 1200 120 1700-160 2600-200"/>
+      </defs>
+      <g id="hills" fill="none" stroke="#bfe3e6" stroke-opacity=".17" stroke-width="1.5"></g>
+      <use href="#way" fill="none" stroke="url(#rt)" stroke-width="34" stroke-linecap="round" opacity=".16"/>
+      <use href="#way" fill="none" stroke="url(#rt)" stroke-width="9" stroke-linecap="round"/>
+      <g fill="#0e2a33" stroke="#fff" stroke-width="6"><circle cx="290" cy="380" r="12"/><circle cx="420" cy="335" r="12"/><circle cx="550" cy="360" r="12"/><circle cx="675" cy="290" r="12"/><circle cx="795" cy="312" r="12"/></g>
+      <path d="M910 235C880 196 866 178 866 156a44 44 0 0 1 88 0C954 178 940 196 910 235z" fill="#cfe663"/><circle cx="910" cy="156" r="17" fill="#0e2a33"/>
+    </svg>
+    <div class="in" style="padding-inline:max(5vw,18px);max-width:1240px">
+      <header><h1><span class="mid">내가 나로 살아가는 미래 설계</span> <span>퇴직 후의 고민,<br>스스로 답을 찾는 곳</span></h1><p id="date"></p></header>
+      <div class="ask" id="ask"><h2>어떤 고민이 있으세요?</h2><p class="sub">고민을 누르면 무엇부터 하면 좋을지 알려 드려요.</p><button id="resume" hidden></button><div class="pick" id="pick"><div id="asks" aria-live="polite"></div></div><p class="sub" id="asof" style="margin:0" hidden>2026년 12월에 확인한 내용입니다. 제도는 바뀔 수 있으니 정확한 기준과 금액은 연결된 곳에서 확인하세요.</p></div>
+      <ol class="steps"><li><b>1</b>고민을 고르고</li><li><b>2</b>먼저 할 일을 해 보고</li><li><b>3</b>나를 점검합니다</li></ol>
+    </div>
+  </div>
+  <div class="band" id="dates"><div class="in"><div id="dform"><h2 tabindex="-1">놓치면 안 되는 날짜</h2><p class="sub">퇴직금, 건강보험, 실업급여는 기한이 있어요. 퇴직일을 넣으면 마감 날짜를 알려 드려요.</p><label>퇴직일 (예정일도 괜찮아요)<input type="date" id="ret" min="2000-01-01" max="2099-12-31"></label><p class="sub" id="dhint" hidden>날짜 칸을 다시 누르면 고칠 수 있어요.</p></div><div id="due" aria-live="polite"></div></div></div>
+  <div class="band rvhome" id="rvhome"></div>
+  <div class="rechead"><div class="in"><h2>내 생활 기록하기</h2><p class="sub">아래에서 오늘 한 일을 표시하면 「내가 해낸 일」에 하나씩 쌓입니다.</p></div></div>
+  <div id="winhome"></div>
+  <nav id="board" aria-label="상황별 보기"></nav>
+  <div class="band ref" id="ref"><div class="in stackv"><h2>참고 정보</h2><p class="sub">퇴직 후의 생활을 더 읽고 보고 싶을 때 눌러 보세요.</p><div class="links" id="rlinks"></div><p id="mine" hidden>나에게만 보이는 기록: <a href="#writing">글쓰기</a> · <a href="#talk">상담 문의</a></p></div></div>
+  <div class="band talkband"><div class="in"><div><h2>퇴직 후의 고민, 함께 이야기해요</h2><p>1:1 상담이며, 1인 1회 2시간 예약제입니다. 버튼을 누르면 카카오톡 오픈채팅이 열립니다.</p></div><a class="chat" href="https://open.kakao.com/o/sqA8ujZi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5C6.5 3.5 2 7 2 11.3c0 2.8 1.9 5.2 4.700 6.600L5.700 21.500l4.200-2.700c.7.1 1.400.2 2.100.2 5.500 0 10-3.500 10-7.700S17.500 3.500 12 3.500z"/></svg>퇴직 고민, 채팅으로 상담하기</a></div></div>
+</section>
+
+<!-- 돈 -->
+<!-- 내가 해낸 일 -->
+<section data-v="record" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">내가 해낸 일</h1></div></div>
+  <div class="band"><div class="in stackv"><div><h2 id="whead"></h2><p class="sub" id="wsub" style="margin-top:8px"></p></div><ul class="wcat" id="wcat"></ul></div></div>
+  <div class="band"><div class="in stackv"><h2>날짜별로 보기</h2><div id="wlist"></div></div></div>
+  <div class="band peach"><div class="in"><form id="wform"><h2>오늘 해낸 일 적기</h2><p class="sub">작은 일도 좋아요. 적으면 위 기록에 쌓입니다.</p><label>해낸 일<input id="w-text" maxlength="120" placeholder="예: 옛 동료에게 먼저 연락하기" autocomplete="off" required></label><label>어느 분야인가요?<select id="w-cat" required><option value="">눌러서 골라 주세요</option><option value="0">돈</option><option value="1">마음</option><option value="2">건강</option><option value="3">자기계발</option><option value="4">여가</option><option value="5">일</option></select></label><div><button class="btn">적어 두기</button></div></form></div></div>
+</section>
+
+<section data-v="review" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">1분 점검</h1></div></div>
+  <div class="band"><div class="in two">
+    <div class="stackv"><h2>요즘 나는 어떤가요?</h2><p class="sub">나와 가까운 숫자를 누르세요. 누르면 자동으로 저장됩니다.</p><div id="rvq"></div></div>
+    <div class="stackv" id="rvout" aria-live="polite"></div>
+  </div></div>
+  <div class="band peach"><div class="in stackv"><h2>적어 둔 기록으로 보면</h2><p class="sub">최근 7일 가운데 기록한 날을 색으로 표시했어요.</p><ul class="rec" id="rvrec"></ul><p id="rvgap" class="read"></p></div></div>
+</section>
+
+<section data-v="money" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><div><h1 tabindex="-1">돈 흐름</h1><p id="mtop"></p></div></div></div>
+  <div class="band peach"><div class="in stackv">
+    <h2 id="mhead"></h2>
+    <p id="mread" role="status"></p>
+    <svg id="chart" role="img" aria-label="나이에 따라 남는 돈 그래프"></svg>
+    <div class="seg" role="group" aria-labelledby="npl"><b id="npl" style="flex-basis:100%">국민연금을 몇 살부터 받을까요?</b><span id="nps" class="seg"></span></div>
+    <p class="sub" id="npsub"></p>
+  </div></div>
+  <div class="band"><div class="in">
+    <p id="exnote" style="margin-bottom:22px"></p>
+    <div class="two">
+      <div class="stackv"><h2>매달 들어오는 돈</h2><p class="sub sv">적으면 자동으로 저장됩니다.</p><div class="nums" id="f-in"></div><div id="flow"></div></div>
+      <div class="stackv"><h2>매달 나가는 돈</h2><p class="sub sv">적으면 자동으로 저장됩니다.</p><div class="nums" id="f-out"></div></div>
+    </div>
+  </div></div>
+  <div class="band mist"><div class="in two">
+    <div class="stackv"><h2>모아 둔 돈과 계산 기준</h2><p class="sub sv">적으면 자동으로 저장됩니다.</p><div class="nums" id="f-base"></div><p class="read" id="r-save"></p></div>
+    <div class="stackv"><h2>계산할 때 알아 두세요</h2>
+      <p>세금과 갑자기 드는 큰돈은 빠져 있습니다. 실제보다 조금 좋게 나올 수 있어요. 나중에 남는 돈은 물가가 오른 그때의 금액이라, 지금 돈으로 치면 더 적은 금액입니다.</p>
+      <p>국민연금은 1965~1968년생의 원래 받는 나이인 64세가 기준입니다. 1년 당기면 6% 줄고, 1년 늦추면 7.2% 늘어나는 것으로 계산했습니다.</p>
+      <p>일찍 받는 동안 버는 돈이 일정 금액을 넘으면 연금이 멈출 수 있습니다. 신청 전에 국민연금공단(국번 없이 1355)에 확인하세요.</p>
+      <p class="tap"><a href="https://www.nps.or.kr">국민연금공단 열기</a></p></div>
+  </div></div>
+</section>
+
+<!-- 집 -->
+<section data-v="house" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">부동산</h1></div></div>
+  <div class="band"><div class="in stackv"><div><h2>요즘 부동산 소식</h2><p class="sub">2026년 12월 23일에 찾아 적은 내용입니다. 자동으로 바뀌지는 않아요.</p></div>
+    <ul class="list" id="news"></ul></div></div>
+  <div class="band peach"><div class="in two">
+    <div class="stackv"><h2>내가 지켜보는 집</h2><ul class="list" id="homes"></ul></div>
+    <form id="hform" class="stackv"><h2 id="hft">지켜볼 집 적기</h2>
+      <label>동네와 집 이름<input id="h-name" maxlength="60" autocomplete="off" required></label>
+      <label>처음 적는 집값 (만원 단위)<input id="h-old" inputmode="numeric" placeholder="5억 2천만원이면 52000" autocomplete="off" required></label><p class="read" id="r-old" aria-live="polite"></p>
+      <label>지금 집값 (만원 단위, 몰라도 돼요)<input id="h-now" inputmode="numeric" autocomplete="off"></label><p class="read" id="r-now" aria-live="polite"></p>
+      <label>메모<input id="h-memo" maxlength="120" autocomplete="off"></label>
+      <div class="row"><button class="btn" id="hsave">적어 두기</button><button type="button" class="btn2" id="hcancel" hidden>그만두기</button></div></form>
+  </div></div>
+  <div class="band mist"><div class="in stackv"><h2>직접 확인하는 곳</h2><div class="links" id="hlinks"></div></div></div>
+</section>
+
+<!-- 다이어리 -->
+<section data-v="diary" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">다이어리</h1></div></div>
+  <div class="band"><div class="in two">
+    <div class="stackv"><form id="dform2"><p class="sub">오늘의 질문</p><h2 id="dq"></h2>
+      <label>떠오르는 장면을 편하게 적어 보세요. 질문과 다른 이야기도 좋아요.<textarea id="d-text" maxlength="3000" required></textarea></label>
+      <div><button class="btn">적어 두기</button></div></form></div>
+    <div class="stackv"><h2 id="dcalh"></h2><div id="dweek"></div><p id="dcals"></p><div class="cal" id="dcal"></div><p class="sub">적으면 그날이 색으로 표시됩니다. 공책에 쓰셨으면 날짜를 눌러 표시하세요.</p></div>
+  </div></div>
+  <div class="band peach"><div class="in stackv"><h2>내가 쓴 다이어리</h2><ul class="list" id="dlist"></ul></div></div>
+</section>
+
+<!-- 명상 -->
+<section data-v="calm" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">명상</h1></div></div>
+  <div class="band peach"><div class="in stackv"><h2>함께하는 명상</h2><div class="links" id="mlinks"></div><p class="sub" id="mvid" hidden>영상은 유튜브에서 열립니다. 다 보신 뒤 돌아와서 눌러 주세요.</p><div id="mdone" hidden></div></div></div>
+  <div class="band calm" id="calm"><div class="in">
+    <h2 id="cguide">숨을 들이쉴 때 하나, 내쉴 때 둘</h2>
+    <div class="orb"><div><b id="clock">5:00</b><span id="breath">준비되면 시작</span></div></div>
+    <div class="seg" role="group" aria-label="명상 시간" id="mins"></div>
+    <button class="btn" id="go">시작</button>
+    <p style="font-size:17px">다른 생각이 나도 괜찮습니다. 다시 하나부터 세세요. 휴대폰 화면이 꺼지면 끝나는 종소리가 안 들릴 수 있어요.</p>
+  </div></div>
+  <div class="band"><div class="in two">
+    <div class="stackv"><h2 id="calh"></h2><p id="cals"></p><div class="cal" id="cal"></div><p class="sub">날짜를 누르면 지난날도 표시하거나 지울 수 있어요.</p></div>
+    <div class="stackv" id="cnotes" hidden><h2>전에 적은 느낀 점</h2><ul class="list" id="notes"></ul></div>
+  </div></div>
+</section>
+
+<!-- 건강, 자기계발 -->
+<section data-v="body" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">건강</h1></div></div>
+  <div class="band"><div class="in two">
+    <div class="stackv"><h2>내 몸 돌보기</h2><ul class="list trk" id="body"></ul></div>
+    <div class="stackv"><form id="body-nf"><h2>오늘 몸 상태 한 줄</h2><label>잠, 통증, 기분처럼 느낀 대로 적으세요<textarea id="body-n" maxlength="400" required></textarea></label><div><button class="btn">적어 두기</button></div></form>
+      <ul class="list" id="body-notes"></ul></div>
+  </div></div>
+  <div class="band peach"><div class="in"><form id="body-f"><h2>건강 습관 추가하기</h2><label>새로 해 보고 싶은 것<input id="body-t" maxlength="40" placeholder="예: 근력 운동" autocomplete="off" required></label><div><button class="btn">추가하기</button></div></form></div></div>
+</section>
+
+<section data-v="grow" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">자기계발</h1></div></div>
+  <div class="band"><div class="in two">
+    <div class="stackv"><h2>배우고 있는 것</h2><ul class="list trk" id="grow"></ul></div>
+    <div class="stackv"><form id="grow-nf"><h2>오늘 배운 것 한 줄</h2><label>영어 표현이나 새로 안 것을 적으세요<textarea id="grow-n" maxlength="400" required></textarea></label><div><button class="btn">적어 두기</button></div></form>
+      <ul class="list" id="grow-notes"></ul></div>
+  </div></div>
+  <div class="band peach"><div class="in"><form id="grow-f"><h2>배울 것 추가하기</h2><label>새로 배우고 싶은 것<input id="grow-t" maxlength="40" placeholder="예: 책 읽기, 컴퓨터 배우기" autocomplete="off" required></label><div><button class="btn">추가하기</button></div></form></div></div>
+</section>
+
+<!-- 여가 -->
+<section data-v="job" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">일</h1></div></div>
+  <div class="band"><div class="in two">
+    <div class="stackv"><h2>일자리를 위해 하고 있는 것</h2><ul class="list trk" id="job"></ul></div>
+    <div class="stackv"><form id="job-nf"><h2>지원 기록 한 줄</h2><label>지원한 곳, 만난 사람, 들은 이야기를 적으세요<textarea id="job-n" maxlength="400" placeholder="예: 하늘시 도서관 안내직에 지원함" required></textarea></label><div><button class="btn">적어 두기</button></div></form>
+      <ul class="list" id="job-notes"></ul></div>
+  </div></div>
+  <div class="band peach"><div class="in"><form id="job-f"><h2>할 일 추가하기</h2><label>일자리를 위해 해 보고 싶은 것<input id="job-t" maxlength="40" placeholder="예: 이력서 다듬기" autocomplete="off" required></label><div><button class="btn">추가하기</button></div></form></div></div>
+</section>
+<section data-v="leisure" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">여가</h1></div></div>
+  <div class="band peach"><div class="in two">
+    <div class="stackv"><h2>하고 싶은 여가</h2><ul class="list" id="leisure"></ul></div>
+    <form id="lform"><h2>하고 싶은 여가 추가하기</h2><label>하고 싶은 것<input id="l-text" maxlength="120" placeholder="예: 가까운 산 걷기" autocomplete="off" required></label><div><button class="btn">추가하기</button></div></form>
+  </div></div>
+</section>
+
+<!-- 글쓰기 -->
+<section data-v="writing" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">글쓰기</h1></div></div>
+  <div class="band"><div class="in two">
+    <div class="stackv"><h2>이번 주에 쓴 날</h2><ul class="list trk" id="chan"></ul></div>
+    <div class="stackv"><h2>이번 주 조회수</h2><p class="sub">각 사이트의 통계 화면을 보고 적어 주세요. 다음 주에 비교해 보여 드려요.</p><p class="sub sv">적으면 자동으로 저장됩니다.</p><div class="nums" id="f-view"></div><p id="vsum" role="status"></p></div>
+  </div></div>
+  <div class="band peach"><div class="in two">
+    <div class="stackv"><h2>다음에 할 일</h2><ul class="list" id="todo"></ul></div>
+    <form id="tform"><h2>할 일 추가하기</h2><label>글 제목이나 할 일<input id="t-text" maxlength="120" autocomplete="off" required></label><div><button class="btn">추가하기</button></div></form>
+  </div></div>
+  <div class="band"><div class="in stackv"><h2>글 끝에 붙이는 상담 안내</h2>
+    <p class="sub">글을 다 쓴 뒤 복사해서 맨 끝에 붙여넣으세요.</p>
+    <blockquote class="ctat" style="background:var(--mist)"></blockquote>
+    <p id="ctaneed">아직 내 오픈채팅 주소가 없어요. <a href="#talk">주소 적으러 가기</a></p>
+    <div><button class="btn" data-copy>안내글 복사</button></div></div></div>
+  <div class="band mist"><div class="in stackv"><h2>바로 가기</h2><div class="links" id="wlinks"></div></div></div>
+</section>
+
+<!-- 상담 -->
+<section data-v="talk" hidden>
+  <div class="top"><div class="in"><a href="#home">← 처음으로</a><h1 tabindex="-1">상담 문의</h1></div></div>
+  <div class="band talkband"><div class="in"><div><h2>상담하시려면 노란 버튼을 눌러 주세요</h2><p>카카오톡 1:1 오픈채팅이 열립니다. 아래 칸에 적은 글은 상담하는 사람에게 전달되지 않아요.</p></div><a class="chat" href="https://open.kakao.com/o/sqA8ujZi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5C6.5 3.5 2 7 2 11.3c0 2.8 1.9 5.2 4.700 6.600L5.700 21.500l4.200-2.700c.7.1 1.400.2 2.100.2 5.500 0 10-3.500 10-7.700S17.500 3.500 12 3.500z"/></svg>퇴직 고민, 채팅으로 상담하기</a></div></div>
+  <div class="band"><div class="in two">
+    <div class="stackv"><h2 id="thead"></h2><ul class="list" id="talks"></ul></div>
+    <form id="qform"><h2>받은 문의 적어 두기</h2><p class="sub">상담을 받은 사람이 혼자 보려고 적는 칸입니다.</p>
+      <label>상대방 이름 (별명으로 적으세요)<input id="q-name" maxlength="30" placeholder="예: 하늘님" autocomplete="off" required></label>
+      <label>어떤 고민인가요?<input id="q-topic" maxlength="120" autocomplete="off" required></label>
+      <label>어디서 보고 오셨나요?<select id="q-from"><option>블로그</option><option>티스토리</option><option>네이버 카페</option><option>유튜브</option><option>책 웹앱</option><option>모름</option></select></label>
+      <div><button class="btn">적어 두기</button></div></form>
+  </div></div>
+  <div class="band peach"><div class="in stackv"><h2>글 끝에 붙이는 상담 안내</h2>
+    <label style="max-width:640px">내 카카오 오픈채팅 주소<input id="c-url" inputmode="url" maxlength="200" placeholder="https://open.kakao.com/o/example" autocomplete="off"></label>
+    <p class="sub" id="ctasv" role="status"></p>
+    <blockquote class="ctat"></blockquote>
+    <div><button class="btn" data-copy>안내글 복사</button></div></div></div>
+</section>
+</main>
+<footer class="band"><div class="in"><p id="where" class="sub"></p></div></footer>
+<div id="toast" role="status" hidden><span></span><button>되돌리기</button></div>
+
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const put=(id,h)=>{const e=$(id);if(e._h!==h){e._h=h;e.innerHTML=h}};
+const num=s=>{const q=String(s??'').split('억');if(q.length===2)return num(q[0])*1e4+num(q[1]);const n=parseFloat(String(s??'').replace(/[^\d.]/g,''));return isFinite(n)?n:0};
+const won=m=>{const s=m<0?'-':'';m=Math.round(Math.abs(m));const e=Math.floor(m/1e4),r=m%1e4;return s+(e?e.toLocaleString()+'억'+(r?' '+r.toLocaleString()+'만원':'원'):r.toLocaleString()+'만원')};
+const pad=n=>String(n).padStart(2,'0'), key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n), parse=k=>{const[a,b,c]=k.split('-');return new Date(a,b-1,c)};
+const WD='일월화수목금토', say=k=>{const d=parse(k);return `${d.getMonth()+1}월 ${d.getDate()}일`};
+const monday=d=>add(d,-((d.getDay()+6)%7));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+
+/* ---------- 처음 들어 있는 내용 ---------- */
+/* 명상 영상: 유튜브 주소와 제목을 넣으면 숨 세기 대신 영상이 나온다. 예: {u:'https://youtu.be/...',t:'제목'} */
+const VID={u:'https://www.youtube.com/watch?v=mIg7YktQ3ak',t:'하루를 여는 10분 명상'},TS='https://trueselfclass.com/life-review';
+/* 나를 돌아보는 다이어리: 하루에 질문 하나. dia 표시, dian 글, diaq 그날의 질문 */
+const DQ=['살면서 가장 즐거웠던 일은 무엇인가요?','살면서 가장 아쉬웠던 일은 무엇인가요?','살면서 가장 행복했던 때는 언제인가요?','살면서 가장 후회되는 일은 무엇인가요?','다른 사람을 위해 했던 일 가운데 기억에 남는 일은 무엇인가요?',
+ '직장에서 즐거웠던 일은 무엇인가요?','직장 생활에서 아쉬웠던 점은 무엇인가요?','일하면서 행복했던 때는 언제인가요?','직장 생활에서 후회되는 일은 무엇인가요?','직장 동료나 후배를 위해 했던 일은 무엇인가요?',
+ '가족과 함께 즐거웠던 일은 무엇인가요?','가족에게 더 해 주지 못해 아쉬웠던 일은 무엇인가요?','가족과 함께 행복했던 날은 언제인가요?','가족에게 미안하고 후회되는 일은 무엇인가요?','가족을 위해 했던 일 가운데 잘했다고 생각하는 일은 무엇인가요?',
+ '오늘 즐거웠던 일은 무엇인가요?','오늘 아쉬웠던 점은 무엇인가요?','오늘 행복했던 순간은 언제인가요?','오늘 후회되는 말이나 행동은 무엇인가요?','오늘 다른 사람을 위해 한 일은 무엇인가요?'];
+const dqOf=k=>{const d=parse(k);return DQ[Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)%DQ.length]};
+const HABITS=[['med','명상'],['blog','블로그'],['tistory','티스토리'],['cafe','네이버 카페']];
+const FIELDS={
+ 'f-in':[['pen','퇴직·개인연금',90,'만원'],['work','용돈벌이 수입',30,'만원'],['nps','국민연금 (64세에 받을 돈)',140,'만원']],
+ 'f-out':[['food','식비',80,'만원'],['home','관리비·집',40,'만원'],['ins','보험·병원',45,'만원'],['hi','건강보험료',20,'만원'],['move','통신·교통',30,'만원'],['gift','경조사·용돈',45,'만원']],
+ 'f-base':[['save','모아 둔 돈',25000,'만원'],['age','지금 나이',58,'세'],['wend','용돈벌이를 그만둘 나이',68,'세'],['rate','1년 투자 수익률',3,'%'],['infl','1년 물가 상승률',2,'%']]};
+const SAMPLE={start:64};Object.values(FIELDS).flat().forEach(f=>SAMPLE[f[0]]=f[2]);
+const HOMES=[{id:'x1',ex:1,name:'하늘시 푸른동 햇살아파트',old:52000,now:51000,memo:'지하철역에서 걸어서 7분'},{id:'x2',ex:1,name:'바다시 솔숲동 작은 주택',old:28000,now:28500,memo:'텃밭이 있음'}];
+const TODO=[{id:'x1',ex:1,t:'이번 주 글 한 편 쓰기'},{id:'x2',ex:1,t:'예전 글 제목 다듬기'},{id:'x3',ex:1,t:'다음 글에 넣을 사진 고르기'}];
+const BODY=[{id:'walk',t:'걷기'},{id:'stretch',t:'스트레칭'}], GROW=[{id:'eng',t:'영어 공부'}], JOB=[{id:'seek',t:'일자리 알아보기'},{id:'cert',t:'자격증 공부'}];
+const NEWS=[
+ ['기준금리가 연 3.25%로 올랐습니다','한국은행이 11월 26일에 0.25%포인트 올렸습니다. 대출이 있으면 이자가 늘 수 있고, 예금 이자에는 도움이 됩니다.','한국은행','https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y'],
+ ['전국 아파트값은 제자리, 서울은 0.1% 내렸습니다','한국부동산원의 12월 둘째 주 조사입니다. 전세는 전국에서 0.05% 올랐습니다.','아유경제 보도','http://www.areyou.co.kr/news/articleView.html?idxno=100326'],
+ ['직접 사는 집 한 채는 종부세 공제가 14억원으로 커집니다','2027년부터 12억원에서 14억원으로 늘고, 살지 않는 한 채는 12억원 그대로라고 합니다. 내 경우는 국세청(126)에 확인하세요.','리얼캐스트 보도','https://www.rcast.co.kr/news/articleView.html?idxno=32377'],
+ ['주택연금은 부부 중 한 명이 55세 이상이면 알아볼 수 있습니다','살고 있는 집을 맡기고 매달 돈을 받는 제도입니다. 집의 공시가격이 12억원 이하여야 한다고 알려져 있어요. 정확한 조건은 한국주택금융공사(1688-8114)에 확인하세요.','한국주택금융공사','https://www.hf.go.kr']];
+const HL=[['국토교통부 실거래가','실제로 사고판 값','https://rt.molit.go.kr'],['청약홈','아파트 청약 일정','https://www.applyhome.co.kr'],['한국부동산원','매주 나오는 집값 통계','https://www.reb.or.kr'],['한국주택금융공사','주택연금 알아보기','https://www.hf.go.kr']];
+const RL=[['웹북','내가 나로 살아가는 미래 설계','https://chamna1.github.io/retirement-webbook/'],['네이버 블로그','퇴직 후 이야기를 꾸준히 쓰는 곳','https://blog.naver.com/nanuri_'],['티스토리','퇴직 후 생활에서 해 볼 것들','https://chamna1.tistory.com/'],['네이버 카페','은퇴 후 50년','https://cafe.naver.com/dlxogns01'],['유튜브','나다움 LAB','https://www.youtube.com/@NADAUM-Lab1']];
+const WL=[['네이버 블로그','글쓰기와 통계','https://section.blog.naver.com'],['티스토리','글쓰기와 통계','https://www.tistory.com'],['네이버 카페','참여하는 카페','https://section.cafe.naver.com'],['유튜브 스튜디오','영상 올리기와 통계','https://studio.youtube.com'],['웹북','내가 나로 살아가는 미래 설계','https://chamna1.github.io/retirement-webbook/']];
+/* 고민: [분류, 질문, 한마디, 할 일, [알릴 것 이름, 내용], 바로 가기, 덧붙임] */
+const NH=['건강보험공단','https://www.nhis.or.kr'],NT=['전화 1577-1000','tel:15771000'],W24=['고용24','https://www.work24.go.kr'],WT=['전화 1350','tel:1350'],MA=['미래에셋투자와연금센터','https://investpension.miraeasset.com'];
+const ASK=[
+[0,'실업급여, 어떻게 받나요?','정년퇴직이나 계약이 끝난 퇴직도 조건이 맞으면 받을 수 있습니다. 미루지 마세요.',['회사에 「이직확인서」를 처리해 달라고 합니다.','고용24에서 구직 등록을 하고 온라인 교육을 듣습니다.','신분증을 들고 가까운 고용센터에 가서 신청합니다.'],['놓치지 마세요','퇴직 다음 날부터 12개월이 지나면 받을 날이 남아 있어도 더는 받지 못합니다.'],[W24,WT],'퇴직 전 18개월 동안 고용보험에 180일 넘게 들어 있었는지 먼저 확인하세요.'],
+[0,'건강보험료, 얼마나 나올까요?','고지서를 받고 놀라기 전에 미리 계산해 보세요. 줄이는 방법이 있습니다.',['아래 「내 보험료 계산」에서 지역보험료를 계산해 봅니다. 소득과 집, 전세 금액을 넣습니다.','직장에 다니는 가족의 피부양자가 될 수 있는지 확인합니다.','피부양자가 될 수 없으면 「임의계속가입」과 비교해 봅니다. 직장 다닐 때와 비슷한 보험료를 최대 3년 동안 내는 제도입니다.'],['놓치지 마세요','임의계속가입은 처음 받은 지역보험료 고지서의 납부기한부터 2개월 안에 신청해야 합니다.'],[['내 보험료 계산','https://www.nhis.or.kr/nhis/minwon/initCtrbCalcView.do'],NT]],
+[0,'국민연금, 언제 얼마나 나오나요?','어렵지 않습니다. 본인 확인만 하면 5분 안에 볼 수 있습니다.',['아래 「예상연금 조회」를 누릅니다.','「예상연금액 조회」를 고르고, 휴대폰이나 카카오 같은 간편인증으로 본인 확인을 합니다.','나온 나이와 금액을 「내 돈 흐름」에 적어 둡니다.'],['받는 나이','1961~64년생 63세, 1965~68년생 64세, 1969년생부터 65세입니다.'],[['예상연금 조회','https://www.nps.or.kr/elctcvlcpt/comm/getOHAC0000M3.do?menuId=MN24001715'],['전화 1355','tel:1355'],['내 돈 흐름 계산하기','#money']],'휴대폰에서는 「내 곁에 국민연금」 앱으로도 볼 수 있습니다. 어려우면 1355에 전화해 물어보세요.'],
+[1,'명함이 없어지니, 나는 누구일까요?','사라진 것은 직함이지, 내가 아닙니다.',['회사 이름과 직함을 빼고 나를 세 줄로 적어 봅니다.','살아오며 가장 나다웠던 때를 하나 떠올립니다. 그때 무엇이 좋았는지 적습니다.','그 가운데 이번 주에 다시 해 볼 것을 하나 고릅니다.'],0,[['다이어리에 적기','#diary']]],
+[1,'불안하고 허전한 마음, 어떻게 다스릴까요?','불안은 약해서가 아니라, 삶이 크게 바뀌어서 옵니다.',['하루 가운데 조용히 있을 수 있는 10분을 정합니다.','10분 명상 영상을 보며 따라 합니다. 아래 「영상 보며 명상하기」를 누르세요.','일어나고, 걷고, 자는 시간을 정해 둡니다. 하루의 틀이 마음을 붙잡아 줍니다.'],['먼저 겪은 사람의 이야기','저도 「나는 왜 이렇게 재미없는 사람이지?」 하고 자책하던 때가 있었습니다. 지나온 삶을 차분히 돌아보는 명상을 하면서, 왜 공허했는지 조금씩 알게 되었습니다.'],[['영상 보며 명상하기','#calm']],'명상은 마음을 돌보는 습관이며 치료를 대신하지는 않습니다. 힘든 마음이 2주 넘게 이어지면 아래 상담도 받아 보세요.'],
+[1,'너무 힘든데, 누구에게 말하죠?','혼자 참지 마세요. 도움을 청하는 것도 용기입니다.',['가까운 사람 한 명에게 말해 봅니다.','말하기 어려우면 상담 전화를 겁니다.'],['꼭 기억하세요','죽고 싶은 생각이 들면 바로 109로 전화하세요. 당장 위험하면 119입니다.'],[['상담 1577-0199','tel:15770199'],['위급할 때 109','tel:109'],['정신건강정보','https://www.mentalhealth.go.kr']]],
+[2,'내 몸, 어디부터 챙겨야 할까요?','답은 이미 받아 둔 건강검진 결과표에 있습니다.',['지난 몇 해의 검진 결과표를 꺼내 나란히 놓습니다.','해마다 기준을 벗어나는 수치에 동그라미를 칩니다.','가장 급한 것 하나를 골라 병원에서 물어보고, 운동과 음식을 거기에 맞춥니다.'],['놓치지 마세요','무료 건강검진은 대상인 해의 12월 31일까지 받아야 합니다.'],[NH,NT],'결과표가 없으면 공단 홈페이지이나 「The건강보험」 앱에서 지난 결과를 볼 수 있습니다.'],
+[2,'운동과 음식, 무엇부터 할까요?','걷기만으로는 부족합니다. 다리 힘부터 키우세요.',['의자에서 앉았다 일어나기를 10번 합니다. 몸에 맞게 조금씩 늘립니다.','근력 운동은 일주일에 두 번 이상, 걷기는 매일 30분쯤 합니다.','끼니마다 생선, 두부, 달걀 같은 단백질을 하나 넣고, 짠 음식과 단 음식을 줄입니다.'],['조심하세요','아픈 곳이 있거나 치료 중이면 의사에게 먼저 물어보고 시작하세요.'],[['무료 체력 측정, 국민체력100','https://nfa.kspo.or.kr'],['오늘 운동 표시하기','#body']]],
+[3,'이 나이에 무엇을 배우면 좋을까요?','쓸모보다 궁금한 것부터 고르세요. 그래야 오래갑니다.',['예전에 미뤄 둔 것을 세 가지 적습니다.','하나만 골라 무료 강좌를 한 번 들어 봅니다.','재미있으면 한 달 이어 가고, 아니면 다음 것으로 바꿉니다.'],0,[['K-MOOC','https://www.kmooc.kr'],['온국민평생배움터','https://www.all.go.kr'],['배울 것 적기','#grow']]],
+[3,'자격증, 따면 일로 이어질까요?','따기 전에 그 일자리가 있는지부터 보세요.',['고용24에서 그 자격을 찾는 일자리가 우리 동네에 있는지 봅니다.','그 일을 하는 사람에게 하루 일과를 물어봅니다.','배우기로 했으면 「국민내일배움카드」로 학원비를 지원받을 수 있는지 확인합니다.'],['돈 내기 전에','카드를 먼저 받아야 지원됩니다. 학원비부터 내지 마세요.'],[W24,WT]],
+[4,'하루가 너무 긴데, 무엇을 하며 보낼까요?','시간을 때우는 일 말고, 기다려지는 일을 하나 만드세요.',['일주일에 하루를 「나가는 날」로 정합니다.','해 보고 싶던 것을 적고, 이번 주에 하나를 합니다.','쉬는 시간도 미리 정해 둡니다.'],0,[['해 볼 것 적기','#leisure'],['문화포털','https://www.culture.go.kr'],['대한민국 구석구석','https://korean.visitkorea.or.kr']]],
+[4,'함께할 사람이 없으면 어떡하죠?','먼저 연락하는 사람이 관계를 이어 갑니다.',['보고 싶은 옛 동료나 친구 한 명에게 오늘 안부를 보냅니다.','동네 모임이나 강좌에 한 번 가 봅니다.','한 달에 한 번 봉사로 새 사람을 만납니다.'],0,[['1365 자원봉사','https://www.1365.go.kr']],'미래에셋투자와연금센터가 4050 직장인 2,000명에게 물었더니, 주변 사람과 잘 지내고 취미 생활에 기대가 큰 사람일수록 은퇴 자신감이 높았습니다.'],
+[5,'이 나이에 다시 일할 수 있을까요?','있습니다. 다만 일자리는 공고보다 사람을 통해 더 많이 옵니다.',['아는 분 세 분께 일을 찾는다고 말합니다.','「중장년내일센터」에서 무료 상담을 받고 이력서를 고칩니다.','하루에 하나씩 지원하고 적어 둡니다.'],0,[W24,WT,['지원한 곳 적기','#job']],'미래에셋은퇴연구소의 2019년 조사에서는 5060 퇴직자 10명 가운데 8명이 다시 일자리를 구했습니다.'],
+[5,'나에게 맞는 일은 무엇일까요?','월급의 크기보다, 오래 할 수 있는지를 먼저 보세요.',['돈, 자격, 좋아하는 일, 보람 가운데 가장 중요한 하나를 고릅니다.','일주일에 며칠, 하루 몇 시간을 일할지 정합니다.','짧은 일로 먼저 해 보고, 맞으면 이어 갑니다.'],['알아 두세요','실업급여를 받는 동안 일을 하면 짧은 일이라도 고용센터에 꼭 알려야 합니다.'],[W24,WT]]];
+const TIP=[
+['돈 걱정을 줄이려면?','얼마가 있는지보다 어떻게 들어오고 나가는지 아는 것이 먼저입니다.','한 달에 한 번 숫자를 고쳐 적으면 달라진 점이 보입니다.'],
+['흔들리는 마음을 돌보려면?','짧게라도 지나온 삶을 자주 돌아보는 것이 좋습니다.','하루 중 조용한 때를 정해 두면 이어 가기 쉽습니다.'],
+['건강을 오래 지키려면?','무리한 운동보다 꾸준한 습관이 먼저입니다.','실천한 날을 표시해 두면 내 몸에 맞는 흐름이 보입니다.'],
+['자기계발로 일상을 즐겁게 보내려면?','완벽한 계획보다 한 걸음 내딛는 용기가 먼저입니다.','배우고 싶은 것을 하나 정하고, 익숙해지면 하나씩 늘려 가세요.'],
+['여가를 잘 보내려면?','남는 시간에 쉬기보다 쉴 시간을 먼저 정해 두세요.','하고 싶은 것을 적어 두면 그날 고르기 쉽습니다.'],
+['새 일을 찾고 꾸준히 이어 가려면?','한꺼번에 많이 하기보다 정한 만큼 꾸준히 하는 편이 좋습니다.','실천한 날을 표시해 두면 어디에 힘을 쏟는지 보입니다.']];
+const CC=['#ff8a6b','#f79ac0','#5fd3b3','#6db8f7','#ffc94d','#cfe663'];
+$('hills').innerHTML=[[930,430,1.1],[250,190,1]].map(h=>[.25,.5,.8,1.15,1.55,2,2.5,3.1].map(k=>`<use href="#hl" transform="translate(${h[0]} ${h[1]}) rotate(${k*9}) scale(${k*h[2]})"/>`).join('')).join('');
+const icon=(n,i)=>`<span class="ic" style="background:${CC[i]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICON[n]}"/></svg></span>`;
+const ICON={body:'M6 7v10M18 7v10M3 9.5v5M21 9.5v5M6 12h12',grow:'M4 5.5C7 4 10 4.5 12 6c2-1.5 5-2 8-.5V19c-3-1.5-6-1-8 .5-2-1.5-5-2-8-.5zM12 6v13.5',money:'M3 21h18M6 17v-5M12 17V5M18 17V9',heart:'M12 20S3 14.5 3 8.7A4.7 4.7 0 0 1 12 6.6a4.7 4.7 0 0 1 9 2.1C21 14.5 12 20 12 20z',sun:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19',writing:'M4 20l1-5L16 4l4 4L9 19zM13 7l4 4'};
+const VIEWS=[['blog','블로그'],['tistory','티스토리'],['youtube','유튜브']];
+const links=a=>a.map(l=>`<a href="${l[2]}" target="_blank" rel="noopener">${l[0]}<small>${l[1]}</small></a>`).join('');
+
+/* ---------- 저장 ---------- */
+let D={}, db=null, ready=false, mode='local'; const LS='my-board-v1', timers={}, busy={}, dirty={};
+/* seen: 내 저장 공간에서 기록을 확인함(주인). decided: 어디에 저장할지 정해짐. prov: 답을 기다리는 동안 이 기기에 적은 것 */
+const OWN='my-board-owner'; let seen=false, decided=false, prov=null;
+const readLS=()=>{try{return JSON.parse(localStorage.getItem(LS))||{}}catch{return{}}};
+const isOwner=()=>{try{return !!localStorage.getItem(OWN)}catch{return false}};
+const markOwner=()=>{seen=true;try{localStorage.setItem(OWN,'1')}catch{}};
+const local=()=>{mode='local';if(!prov)D=readLS();open()};
+
+const open=()=>{ready=true;$('wait').hidden=true;$('app').inert=false;render()};
+const SV='적으면 자동으로 저장됩니다.';
+const saved=(id,t)=>{if(id==='cta'&&ready)render();if(id==='plan'||id==='views')document.querySelectorAll((id==='plan'?'[data-v=money]':'[data-v=writing]')+' .sv').forEach(e=>{e.textContent=t;e.style.color=t===SV?'':'var(--ink)';e.style.fontWeight=t===SV?'':700})};
+const fail=()=>toast('저장하지 못했어요. 인터넷 연결을 확인해 주세요.');
+async function flush(id){
+  clearTimeout(timers[id]);
+  if(mode==='local'){try{localStorage.setItem(LS,JSON.stringify(D));delete dirty[id];saved(id,'저장됐어요.')}catch{toast('이 기기에 저장하지 못했어요. 창을 닫으면 사라질 수 있어요.')}return}
+  if(busy[id]||!dirty[id])return;
+  busy[id]=1;const rev=dirty[id];
+  try{await db.doc('board/'+id).set(JSON.parse(JSON.stringify(D[id])));if(!seen)markOwner();if(dirty[id]===rev){delete dirty[id];saved(id,'저장됐어요.')}}
+  catch{busy[id]=0;if(!seen){mode='local';for(const k in dirty)flush(k);render();return}fail();timers[id]=setTimeout(()=>flush(id),8000);return}
+  busy[id]=0;if(dirty[id])flush(id)}
+let rev=0;
+const save=(id,data,wait=0)=>{D={...D,[id]:data};dirty[id]=++rev;prov?.add(id);saved(id,'저장하는 중이에요…');clearTimeout(timers[id]);wait?timers[id]=setTimeout(()=>flush(id),wait):flush(id);render()};
+addEventListener('pagehide',()=>Object.keys(dirty).forEach(flush));
+async function boot(){
+  if(!window.claude?.use)return local();
+  $('wait').hidden=false;$('app').inert=true;
+  const slow=setTimeout(()=>{
+    if(isOwner()){$('wait').textContent='기록을 불러오는 데 시간이 걸리고 있어요. 인터넷 연결을 확인하고 조금 더 기다려 주세요.';return}
+    local();prov=new Set()},5000);
+  const none=()=>{clearTimeout(slow);if(decided)return;decided=true;local();prov=null};
+  try{db=await claude.use('db')}catch{db=null}
+  if(!db)return none();
+  db.collection('board').onSnapshot(s=>{
+    if(decided?mode==='local':s.metadata?.fromCache)return;
+    const n={};s.docs.forEach(d=>n[d.id]=d.data());
+    let push=false;const has=Object.keys(n).length>0;if(has&&!seen)markOwner();
+    if(!decided){
+      decided=true;clearTimeout(slow);const mine=prov,old=readLS();prov=null;
+      if(!has&&Object.keys(old).length)return adopt(old);
+      mode='db';
+      if(mine){let clash=false;push=true;mine.forEach(k=>{if(k in n){clash=true;delete dirty[k]}else{n[k]=D[k];dirty[k]=++rev}});
+        if(clash)toast('저장된 기록을 불러왔어요. 방금 적은 내용은 다시 적어 주세요.')}
+    }
+    for(const k in dirty)n[k]=D[k];
+    D=n;ready?render():open();
+    if(push)for(const k in dirty)flush(k)
+  },()=>{if(!decided)none();else if(mode==='db'&&seen)fail()})}
+/* 이 기기에 적어 둔 것이 있으면 내 저장 공간으로 옮겨 보고, 안 되면(방문자) 이 기기에 그대로 둔다 */
+async function adopt(old){
+  mode='local';D=old;open();const k=Object.keys(old)[0];
+  try{await db.doc('board/'+k).set(old[k]);markOwner();mode='db';for(const i in D){dirty[i]=++rev;flush(i)}render()}catch{}}
+
+/* ---------- 날짜별 기록 ---------- */
+const mid=k=>'m-'+k.slice(0,7), day=k=>D[mid(k)]?.[k]||{};
+const setDay=(k,p)=>{const m={...D[mid(k)]},v={...m[k],...p};for(const f in v)if(!v[f])delete v[f];Object.keys(v).length?m[k]=v:delete m[k];save(mid(k),m)};
+const streak=()=>{let d=new Date(),n=0;if(!day(key(d)).med)d=add(d,-1);while(day(key(d)).med){n++;d=add(d,-1)}return n};
+let undoFn=null,tt;
+function toast(t,u){$('toast').firstChild.textContent=t;undoFn=u;$('toast').lastChild.hidden=!u;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,u?8000:4500)}
+$('toast').lastChild.onclick=()=>{undoFn?.();$('toast').hidden=true};
+const toggle=(k,h,name)=>{const old=day(k)[h];setDay(k,{[h]:old?0:1});if(old)toast(name+' 표시를 지웠어요.',()=>setDay(k,{[h]:old}))};
+
+/* ---------- 돈 계산 ---------- */
+const plan=()=>({...SAMPLE,...D.plan});
+const fac=s=>s<64?1-.06*(64-s):1+.072*(s-64);
+function calc(p){
+  const out=FIELDS['f-out'].reduce((a,f)=>a+p[f[0]],0);
+  const inn=p.pen+(p.age<p.wend?p.work:0)+(p.age>=p.start?p.nps*fac(p.start):0);
+  const pts=[[p.age,p.save]];let bal=p.save,end=null;
+  for(let a=p.age;a<95;a++){const g=(1+p.infl/100)**(a-p.age);
+    const net=12*(p.pen+(a<p.wend?p.work:0)+(a>=p.start?p.nps*fac(p.start)*g:0)-out*g);
+    bal=bal*(1+p.rate/100)+net;if(bal<0&&end===null)end=a;pts.push([a+1,Math.max(0,bal)]);if(end!==null)bal=0}
+  if(end!==null)pts.forEach(q=>{if(q[0]>end)q[1]=0});
+  return{out,inn,pts,end}}
+let pick=null;
+function chart(){
+  const e=$('chart'),W=e.clientWidth;if(!W)return;const p=plan(),{pts,end}=calc(p);if(pts.length<2){e.innerHTML='';return}
+  const H=290,L=4,R=W-14,T=40,B=H-34,a0=pts[0][0],max=Math.max(1,...pts.map(q=>q[1]))*1.05;
+  const x=a=>L+(a-a0)/(95-a0)*(R-L),y=v=>B-v/max*(B-T);
+  const line=pts.map(q=>x(q[0]).toFixed(1)+' '+y(q[1]).toFixed(1)).join('L');
+  let s=`<path d="M${line}L${x(95)} ${B}L${L} ${B}Z" fill="var(--acc)" opacity=".22"/><path d="M${line}" fill="none" stroke="var(--acc)" stroke-width="4" stroke-linejoin="round"/><path d="M${L} ${B}H${R}" stroke="var(--ink)" stroke-width="2"/>`;
+  for(let a=Math.ceil(a0/10)*10;a<95;a+=10)if(x(a)>L+62&&x(a)<W-62)s+=`<text x="${x(a)}" y="${H-8}" text-anchor="middle">${a}세</text>`;
+  s+=`<text x="${L}" y="${H-8}">${a0}세</text><text x="${W}" y="${H-8}" text-anchor="end">95세</text>`;
+  if(p.start>=a0)s+=`<path d="M${x(p.start)} 26V${B}" stroke="var(--ink)" stroke-width="2" stroke-dasharray="5 5"/><text x="${x(p.start)+(x(p.start)>W-150?-6:6)}" y="20" text-anchor="${x(p.start)>W-150?'end':'start'}">국민연금 시작</text>`;
+  const q=pts.find(q=>q[0]===pick);
+  if(q)s+=`<circle cx="${x(q[0])}" cy="${y(q[1])}" r="9" fill="var(--ink)" stroke="var(--bg)" stroke-width="3"/>`;
+  e.innerHTML=s;
+  e._at=px=>Math.max(a0,Math.min(95,Math.round(a0+(px-L)/(R-L)*(95-a0))));
+  $('mread').textContent=q?`${q[0]}세에 남는 돈은 약 ${won(q[1])}입니다.`:'그래프를 누르면 그 나이에 남는 돈이 나와요.'}
+const mfind=p=>{const c=calc(p);return c.end!==null?`모아 둔 돈을 ${c.end}세까지 쓸 수 있습니다`:`95세에도 약 ${won(c.pts.at(-1)[1])}이 남습니다`};
+for(const ev of ['pointerdown','pointermove'])$('chart').addEventListener(ev,e=>{const e2=$('chart');if(!e2._at)return;const a=e2._at(e.clientX-e2.getBoundingClientRect().left);if(a!==pick){pick=a;chart()}});
+new IntersectionObserver(e=>$('mtop').hidden=e.at(-1).isIntersecting,{rootMargin:'-70px 0px 0px'}).observe($('mhead'));
+const ro=new ResizeObserver(chart);ro.observe($('chart'));
+
+/* 숫자 칸 */
+for(const g in FIELDS)$(g).innerHTML=FIELDS[g].map(f=>`<label for="p-${f[0]}"><span>${f[1]} <span class="tag" id="x-${f[0]}">예시</span></span><input id="p-${f[0]}" inputmode="decimal" autocomplete="off"><u>${f[3]}</u></label>`).join('');
+$('f-view').innerHTML=VIEWS.map(v=>`<label for="v-${v[0]}"><span>${v[1]}</span><input id="v-${v[0]}" inputmode="numeric" autocomplete="off"><u>회</u></label>`).join('');
+const ALL=Object.values(FIELDS).flat().map(f=>f[0]);
+const LIM={age:[40,94],wend:[40,95],rate:[0,20],infl:[0,20]};
+ALL.forEach(k=>{const e=$('p-'+k);
+  const val=()=>{let n=num(e.value);if(LIM[k])n=Math.min(LIM[k][1],Math.max(LIM[k][0],n));if(k==='age'||k==='wend')n=Math.round(n);return n};
+  e.oninput=()=>{if((k==='age'||k==='wend')&&num(e.value)<40)return;save('plan',{...D.plan,[k]:val()},700)};
+  e.onblur=()=>render()});
+const wk=()=>key(monday(new Date()));
+VIEWS.forEach(([k])=>{const e=$('v-'+k);e.oninput=()=>{const w=wk(),v={...D.views?.[w]};e.value.trim()?v[k]=Math.round(num(e.value)):delete v[k];save('views',{...D.views,[w]:v},700)};e.onblur=()=>render()});
+const CTA='퇴직하고 나서 드는 고민, 혼자 안고 계시지 않아도 됩니다. 은행에서 32년 일하고 25년째 명상을 해 온 퇴직 선배가 이야기를 들어 드립니다. 카카오 1:1 오픈채팅으로 편하게 말씀해 주세요.';
+const okUrl=u=>/^https:\/\/open\.kakao\.com\/\S+$/.test(u||''), KAKAO='https://open.kakao.com/o/sqA8ujZi', curUrl=()=>D.cta?.url??KAKAO, myUrl=()=>okUrl(curUrl())?curUrl():'';
+$('c-url').oninput=e=>{let u=e.target.value.trim();if(/^open\.kakao\.com/.test(u))u='https://'+u;save('cta',{url:u},700)};
+$('c-url').onblur=()=>render();
+const field=(id,v)=>{const e=$(id);if(e!==document.activeElement)e.value=v};
+
+/* ---------- 돌아보기 ---------- */
+const RV=[['money','돈','돈이 어떻게 들어오고 나가는지 알고 있다','money','돈 흐름에 이번 달 숫자를 적어 보세요'],
+['heart','마음','마음이 대체로 편안하다','diary','하루에 질문 하나, 다이어리부터 적어 보세요'],
+['body','건강','내 몸을 꾸준히 돌보고 있다','body','걷기나 스트레칭 가운데 하나만 골라 보세요'],
+['grow','자기계발','요즘 새로 배우는 것이 있다','grow','배우고 싶은 것을 하나 적어 보세요'],
+['sun','여가','즐겁게 쉬는 시간이 있다','leisure','하고 싶은 여가를 하나 적어 보세요'],
+['writing','일','나에게 맞는 일을 하거나 찾고 있다','job','일자리나 자격증 가운데 하나만 골라 알아보세요']];
+const nn=(w,a='은',b='는')=>w+((w.charCodeAt(w.length-1)-44032)%28?a:b);
+const full=a=>a?.length===6&&a.every(v=>v>0);
+const revs=()=>Object.entries(D.review||{}).filter(e=>full(e[1])).sort((a,b)=>a[0]<b[0]?1:-1);
+function radar(a,o){
+  const P=(i,v)=>{const g=(i*60-90)*Math.PI/180;return[(180+v*21*Math.cos(g)).toFixed(1),(150+v*21*Math.sin(g)).toFixed(1)]};
+  const poly=f=>RV.map((_,i)=>P(i,f(i)).join(',')).join(' ');
+  return`<svg class="radar" viewBox="0 0 360 300" role="img" aria-label="${RV.map((q,i)=>q[1]+' '+a[i]+'점').join(', ')}">`+
+    [1,2,3,4,5].map(v=>`<polygon points="${poly(()=>v)}" fill="none" stroke="var(--line)" stroke-width="${v===5?2:1}"/>`).join('')+
+    (o?`<polygon points="${poly(i=>o[i])}" fill="none" stroke="var(--sub)" stroke-width="3" stroke-dasharray="6 6"/>`:'')+
+    `<polygon points="${poly(i=>a[i])}" fill="var(--acc)" fill-opacity=".2" stroke="var(--acc)" stroke-width="4" stroke-linejoin="round"/>`+
+    RV.map((q,i)=>{const p=P(i,a[i]),l=P(i,5.7);return`<circle cx="${p[0]}" cy="${p[1]}" r="8" fill="${CC[i]}" stroke="var(--ink)" stroke-width="2"/><text x="${l[0]}" y="${+l[1]+(i===0?0:i===3?12:6)}" text-anchor="${i%3===0?'middle':i<3?'start':'end'}">${q[1]} ${a[i]}</text>`}).join('')+'</svg>'}
+const names=l=>l.map(i=>RV[i][1]).join(', ');
+function feel(a){
+  const hi=Math.max(...a),lo=Math.min(...a),at=v=>a.flatMap((x,i)=>x===v?[i]:[]),H=at(hi),L=at(lo);
+  const head=lo>=4?'여섯 가지를 고루 잘 돌보고 있어요':hi<=2?'지금은 여러모로 힘든 때예요':hi===lo?'여섯 가지가 두루 보통이에요':`${H.length>3?'대체로':nn(names(H))} 든든하고, ${L.length>3?'나머지는':nn(names(L))} 조금 더 챙기면 좋겠어요`;
+  return{head,L,lo}}
+const recs=()=>{const has=[null,d=>d.med||d.dia,d=>d.bodyn||body().some(x=>d['x-'+x.id]),d=>d.grown||grow().some(x=>d['x-'+x.id]),null,d=>d.jobn||job().some(x=>d['x-'+x.id])];
+  return has.flatMap((f,i)=>{if(!f)return[];const n=new Date(),on=j=>!!f(day(key(add(n,-j))));return[{i,w:[6,5,4,3,2,1,0].map(on),p:[7,8,9,10,11,12,13].filter(on).length}]})};
+$('rvq').innerHTML=RV.map((q,i)=>`<div class="rq" role="group" aria-labelledby="rq${i}" style="--c:${CC[i]}"><p id="rq${i}">${icon(q[0],i)}<span>${q[2]}</span></p><div class="five">${[1,2,3,4,5].map(v=>`<button data-rv="${i}" data-n="${v}" aria-label="${v}점">${v}</button>`).join('')}</div><p class="ends" aria-hidden="true"><span>아니에요</span><span>정말 그래요</span></p></div>`).join('');
+function review(T){
+  const mine=D.review?.[T]||[0,0,0,0,0,0],all=revs(),cur=all[0],old=all[1],left=mine.filter(v=>!v).length;
+  document.querySelectorAll('[data-rv]').forEach(b=>b.setAttribute('aria-pressed',mine[b.dataset.rv]===+b.dataset.n));
+  const note=left===6?'':left?`<p class="read">${left}가지만 더 누르면 오늘 결과가 나와요.</p>`:'';
+  if(!cur){put('rvout',`<h2>점검 결과</h2>${note||'<p>여섯 가지를 모두 누르면 내 생활의 균형이 그림으로 나옵니다.</p>'}`);
+    put('rvhome','<div class="in one"><div class="stackv"><h2>요즘 나는 어떤가요?</h2><p>여섯 가지를 1분만 점검하면, 잘하고 있는 것과 더 챙길 것을 그림으로 보여 드려요.</p><a class="go" href="#review">1분 점검 시작</a></div></div>')}
+  else{const a=cur[1],o=old?.[1],f=feel(a),up=o?a.flatMap((v,i)=>v>o[i]?[i]:[]):[],dn=o?a.flatMap((v,i)=>v<o[i]?[i]:[]):[];
+    const ch=!o?'다음에 다시 점검하면 달라진 점을 함께 보여 드려요.':(up.length||dn.length)?`${say(old[0])}보다 `+[up.length?`${up.map(i=>RV[i][1]).join(', ')} 점수가 올랐`:'',dn.length?`${dn.map(i=>RV[i][1]).join(', ')} 점수가 내렸`:''].filter(Boolean).join('고, ')+'어요.':`${say(old[0])}과 점수가 같아요.`;
+    const pic=radar(a,o)+(o?`<p class="key"><span>${say(cur[0])}</span><span>${say(old[0])}</span></p>`:'');
+    put('rvout',`${note}<h2>${f.head}</h2><p class="sub">${say(cur[0])}에 점검한 결과예요.</p>${pic}<ul class="fb"><li>${ch}</li>${f.lo<4?f.L.slice(0,2).map(i=>`<li><b>${RV[i][1]}:</b> <a href="#${RV[i][3]}">${RV[i][4]}</a></li>`).join(''):'<li>지금 하던 대로 이어 가시면 됩니다.</li>'}</ul>`);
+    put('rvhome',`<div class="in"><div class="stackv"><p class="sub">${say(cur[0])}에 점검한 결과</p><h2>${f.head}</h2><p>${ch}</p><a class="go" href="#review">${cur[0]===T?'결과 자세히 보기':'오늘 다시 점검하기'}</a></div><div>${radar(a,o)}</div></div>`)}
+  const rc=recs();
+  put('rvrec',rc.map(x=>{const n=x.w.filter(Boolean).length;return`<li style="--c:${CC[x.i]}"><b>${RV[x.i][1]}</b> ${n}일<div role="img" aria-label="최근 7일 가운데 ${n}일">${x.w.map(v=>`<i class="${v?'on':''}"></i>`).join('')}</div><span class="sub">${n===x.p?`그 전 7일에도 ${x.p}일이었어요`:`그 전 7일(${x.p}일)보다 ${Math.abs(n-x.p)}일 ${n>x.p?'늘었어요':'줄었어요'}`}</span></li>`}).join(''));
+  const miss=cur?rc.filter(x=>cur[1][x.i]>=4&&!x.w.some(Boolean)).map(x=>x.i):[],good=cur?rc.filter(x=>cur[1][x.i]<=2&&x.w.filter(Boolean).length>=3).map(x=>x.i):[];
+  $('rvgap').textContent=miss.length?`${nn(names(miss))} 점수가 높은데 최근 7일 기록이 없어요. 한 날을 표시해 두면 더 정확히 돌아볼 수 있어요.`:good.length?`${nn(names(good))} 낮게 매기셨지만, 기록을 보면 꾸준히 하고 계세요.`:''}
+
+/* ---------- 그리기 ---------- */
+const homes=()=>D.homes?.list||HOMES, todos=()=>D.todo?.list||TODO, talks=()=>D.talk?.list||[],leisure=()=>D.leisure?.list||[],body=()=>D.body?.list||BODY,grow=()=>D.grow?.list||GROW,job=()=>D.job?.list||JOB;
+let editing=null;
+const diff=h=>{if(!h.now)return'지금 집값은 아직 적지 않았어요';const d=h.now-h.old;return d?`처음보다 ${won(Math.abs(d))} ${d>0?'올랐어요':'내렸어요'}`:'처음과 같아요'};
+/* 상담 문의와 글쓰기는 만든 사람만 연다. 방문자가 주소로 들어오면 첫 화면을 보여 준다 */
+let owned=false;const owner=()=>!!((mode==='db'&&seen)||D.talk||D.todo||D.views);
+function render(){
+  const now=new Date(),T=key(now),t=day(T),p=plan(),c=calc(p),mon=monday(now);
+  $('date').textContent=`${now.getFullYear()}년 ${now.getMonth()+1}월 ${now.getDate()}일 ${WD[now.getDay()]}요일`;
+  const gap=c.inn-c.out,left=ALL.filter(k=>D.plan?.[k]===undefined).length,ex=left?' <span class="tag">예시 숫자 포함</span>':'';
+  const hs=homes(),td=todos().filter(x=>!x.done),tk=talks(),m=T.slice(0,7),tm=tk.filter(x=>x.d.startsWith(m)).length,st=streak();
+  const week=h=>[0,1,2,3,4,5,6].map(i=>!!day(key(add(mon,i)))[h]);
+  const cnt=h=>week(h).filter(Boolean).length;
+  const tn=tk.filter(x=>x.s!=='마침').length,lz=leisure().filter(x=>!x.done);
+  const tcard=(p,l,none)=>l.length?l.map(x=>{const n=cnt('x-'+x.id);return[p,'',esc(x.t),t['x-'+x.id]?`오늘 했어요. 이번 주 ${n}일째`:n?`이번 주 ${n}일 했어요`:'오늘 하셨으면 눌러 주세요']}):[[p,none,'하고 싶은 것을 적어 보세요','적어 두면 한 날을 표시할 수 있어요']];
+  put('board',[
+   ['money','돈',[
+    left===ALL.length?['money','돈 흐름','내 돈, 몇 살까지 쓸 수 있을까요?','내 숫자를 넣으면 바로 계산해 드려요']:['money','돈 흐름',mfind(p),(gap<0?`이번 달 ${won(-gap)} 모자라요`:`이번 달 ${won(gap)} 남아요`)+ex],
+    ['house','부동산',...(hs.some(h=>!h.ex)?[`지켜보는 집 ${hs.length}곳`,'집값이 바뀌면 눌러서 고쳐 주세요']:['우리 집값, 얼마나 달라졌을까요?','집값을 적어 두고 부동산 소식도 보세요'])]]],
+   ['heart','마음',[
+    ['diary','나를 돌아보는 다이어리','지나온 삶을 차분히 돌아보고 싶다면',t.dia?`오늘 썼어요. 이번 주 ${cnt('dia')}일째`:cnt('dia')?`이번 주 ${cnt('dia')}일 썼어요`:'하루에 질문 하나, 떠오르는 대로 적어 보세요'],
+    ['calm','',VID?VID.t:'오늘 5분 명상',t.med?(st>1?`${st}일째 이어 가고 있어요`:'오늘 하셨어요'):VID?'영상을 보며 따라 하세요':'시간을 재 드려요']]],
+   ['body','건강',tcard('body',body(),'건강 습관 추가하기')],
+   ['grow','자기계발',tcard('grow',grow(),'배울 것 추가하기')],
+   ['sun','여가',[
+    ['leisure','하고 싶은 여가',lz.length?esc(lz[0].t):'쉬면서 하고 싶은 것을 적어 보세요',lz.length>1?`이 밖에 ${lz.length-1}가지가 더 있어요`:lz.length?'다녀오면 「다 했어요」를 누르세요':'산책, 여행, 사진처럼 가벼운 것부터']]],
+   ['writing','일',tcard('job',job(),'할 일 추가하기')]
+  ].map((g,i)=>`<section class="cat c${i+1}" id="cat${i+1}"><div><h2 tabindex="-1">${icon(g[0],i)}${g[1]}</h2><ul>${g[2].map(b=>`<li><a ${b[0][0]==='h'&&b[0][4]==='s'?`href="${b[0]}" target="_blank" rel="noopener" class="out"`:`href="#${b[0]}"`}>${b[1]?`<span>${b[1]}</span>`:''}<b>${b[2]}</b><small>${b[3]}</small></a></li>`).join('')}</ul><div class="tip" style="border-color:${CC[i]}"><p>${TIP[i][0]}</p><p><b>${TIP[i][1]}</b></p><p>${TIP[i][2]}</p></div></div></section>`).join(''));
+
+  drawSteps();drawDates(T);drawWins(T);review(T);$('mine').hidden=!owner();if(owner()!==owned){owned=owner();queueMicrotask(()=>route())}
+  $('mhead').textContent=$('mtop').textContent=(left===ALL.length?'예시: ':'')+mfind(p);
+  put('nps',[60,62,64,67,69].map(s=>`<button data-s="${s}" aria-pressed="${s===p.start}">${s}세</button>`).join(''));
+  $('npsub').textContent=`${p.start}세부터 받으면 매달 약 ${won(p.nps*fac(p.start))} (지금 돈 가치로)`;
+  $('exnote').innerHTML=left?`<span class="tag">예시</span> 표시가 붙은 ${left}칸은 가짜 숫자예요. 칸을 눌러 내 숫자로 바꾸면 맨 위의 결과가 바로 달라집니다.`:'모두 내 숫자로 채웠습니다. 칸을 누르면 언제든 고칠 수 있어요.';
+  ALL.forEach(k=>{field('p-'+k,p[k].toLocaleString());$('x-'+k).hidden=D.plan?.[k]!==undefined});
+  $('r-save').textContent='모아 둔 돈은 '+won(p.save)+'으로 계산합니다';
+  const mx=Math.max(c.inn,c.out,1);
+  put('flow',[['','이번 달 들어오는 돈',c.inn],['out','이번 달 나가는 돈',c.out]].map(r=>`<div class="bar ${r[0]}"><p><span>${r[1]}</span><b>${won(r[2])}</b></p><div style="width:${r[2]/mx*100}%"></div></div>`).join('')+`<p style="margin-top:14px;font-weight:700;font-size:22px">${gap<0?won(-gap)+' 모자라서 모아 둔 돈에서 씁니다':won(gap)+' 남습니다'}</p>`);
+  chart();
+
+  put('homes',hs.map(h=>`<li><h3>${esc(h.name)}${h.ex?' <span class="tag">예시</span>':''}</h3><p><b style="font-size:24px">${won(h.now||h.old)}</b><br>${diff(h)}</p>${h.memo?`<p class="sub">${esc(h.memo)}</p>`:''}<div class="row" style="justify-content:flex-start"><button class="btn2" style="flex:none" data-edit="${esc(h.id)}">고치기</button><button class="btn2" data-del="homes" data-id="${esc(h.id)}">지우기</button></div></li>`).join('')||'<li>아직 적은 집이 없어요.</li>');
+
+  put('mlinks',links([...VID?[['▶ '+VID.t,'마음수련 명상 유튜브, 약 10분',VID.u]]:[],['라이프리뷰 명상','마음수련 명상센터의 90분 명상 안내',TS]]));
+  $('calm').hidden=!!VID;$('mvid').hidden=$('mdone').hidden=!VID;if(VID)put('mdone',`<button class="btn" data-h="med">${t.med?'오늘 표시 취소':'오늘 명상했어요'}</button>`);
+  $('calh').textContent=`${now.getMonth()+1}월에 명상한 날`;
+  const y=now.getFullYear(),mo=now.getMonth(),last=new Date(y,mo+1,0).getDate();let md=0,h=[...WD].map(w=>`<span>${w}</span>`).join('')+'<span></span>'.repeat(new Date(y,mo,1).getDay());
+  for(let i=1;i<=last;i++){const k=`${m}-${pad(i)}`,on=!!day(k).med;md+=on;h+=`<button data-day="${k}" aria-pressed="${on}" aria-label="${mo+1}월 ${i}일 명상" ${k>T?'disabled':''} class="${k===T?'now':''}">${i}</button>`}
+  put('cal',h);$('cals').textContent=md?`이번 달 ${md}일 하셨어요.${st>1?` 지금 ${st}일째 이어지고 있습니다.`:''}`:'「오늘 명상했어요」를 누르면 그날이 색으로 표시돼요.';
+  const dayNotes=(f,lim=10)=>Object.keys(D).filter(k=>k.startsWith('m-')).flatMap(k=>Object.entries(D[k])).filter(e=>e[1][f]).sort((a,b)=>a[0]<b[0]?1:-1).slice(0,lim),ns=dayNotes('note');
+  $('cnotes').hidden=!ns.length;put('notes',ns.map(e=>`<li><p class="sub">${say(e[0])}</p><p style="white-space:pre-line">${esc(e[1].note)}</p><div><button class="btn2" data-en="${e[0]}">고치기</button> <button class="btn2" data-note="${e[0]}">지우기</button></div></li>`).join(''));
+
+  $('dq').textContent=dqOf(T);$('dcalh').textContent=`${now.getMonth()+1}월에 쓴 날`;
+  put('dweek',`<div class="week" role="img" aria-label="이번 주 ${cnt('dia')}일">${week('dia').map((o,i)=>`<i class="${o?'on':''}">${'월화수목금토일'[i]}</i>`).join('')}</div>`);
+  let dd=0,dh=[...WD].map(w=>`<span>${w}</span>`).join('')+'<span></span>'.repeat(new Date(y,mo,1).getDay());
+  for(let i=1;i<=last;i++){const k=`${m}-${pad(i)}`,on=!!day(k).dia;dd+=on;dh+=`<button data-day="${k}" data-dd="dia" aria-pressed="${on}" aria-label="${mo+1}월 ${i}일 다이어리" ${k>T?'disabled':''} class="${k===T?'now':''}">${i}</button>`}
+  put('dcal',dh);$('dcals').textContent=dd?`이번 달 ${dd}일 쓰셨어요.`:'아직 쓴 날이 없어요. 한 줄이면 충분합니다.';
+  const dl=dayNotes('dian',1e9).map(e=>`<li><p class="sub">${e[0].slice(0,4)}년 ${say(e[0])}</p>${e[1].diaq?`<h3>${esc(e[1].diaq)}</h3>`:''}<p style="white-space:pre-line;overflow-wrap:anywhere">${esc(e[1].dian)}</p><div><button class="btn2" data-en="${e[0]}" data-nf="dian">고치기</button> <button class="btn2" data-note="${e[0]}" data-nf="dian">지우기</button></div></li>`);
+  put('dlist',dl.join('')||'<li>오늘의 질문에 답을 적으면 여기에 차곡차곡 모입니다.</li>');
+  put('chan',HABITS.slice(1).map(([k,l])=>`<li><div class="row"><h3>${l}</h3><button class="btn2" data-h="${k}">${t[k]?'오늘 표시 취소':'오늘 했어요'}</button></div><div class="week" role="img" aria-label="이번 주 ${cnt(k)}일">${week(k).map((o,i)=>`<i class="${o?'on':''}">${'월화수목금토일'[i]}</i>`).join('')}</div></li>`).join(''));
+  for(const p of ['body','grow','job']){
+    put(p,LISTS[p]().map(x=>{const k='x-'+x.id,w=week(k);return`<li><div class="row"><h3>${esc(x.t)}</h3><button class="btn2" data-h="${esc(k)}" data-n="${esc(x.t)}">${t[k]?'오늘 표시 취소':'오늘 했어요'}</button></div><div class="row"><div class="week" role="img" aria-label="이번 주 ${cnt(k)}일">${w.map((o,i)=>`<i class="${o?'on':''}">${'월화수목금토일'[i]}</i>`).join('')}</div><div class="row" style="justify-content:flex-start;gap:10px"><button class="btn2" data-ed="${p}" data-id="${esc(x.id)}">고치기</button><button class="btn2" data-del="${p}" data-id="${esc(x.id)}">목록에서 빼기</button></div></div></li>`}).join('')||'<li>아직 적은 것이 없어요. 아래에서 하나 추가해 보세요.</li>');
+    put(p+'-notes',dayNotes(p+'n').map(e=>`<li><p class="sub">${say(e[0])}</p><p style="white-space:pre-line">${esc(e[1][p+'n'])}</p><div><button class="btn2" data-en="${e[0]}" data-nf="${p}n">고치기</button> <button class="btn2" data-note="${e[0]}" data-nf="${p}n">지우기</button></div></li>`).join(''))}
+  const v=D.views?.[key(mon)]||{},lv=D.views?.[key(add(mon,-7))]||{};
+  VIEWS.forEach(([k])=>field('v-'+k,v[k]===undefined?'':v[k].toLocaleString()));
+  $('vsum').textContent=VIEWS.filter(x=>v[x[0]]!==undefined&&lv[x[0]]!==undefined).map(x=>{const d=v[x[0]]-lv[x[0]];return`${x[1]}: 지난주보다 ${d?Math.abs(d).toLocaleString()+'회 '+(d>0?'늘었어요':'줄었어요'):'그대로예요'}`}).join('. ');
+  const items=(id,l,none)=>put(id,[...l].sort((a,b)=>!!a.done-!!b.done).map(x=>`<li class="${x.done?'done':''}"><h3>${esc(x.t)}${x.ex?' <span class="tag">예시</span>':''}</h3><div class="row" style="justify-content:flex-start"><button class="btn2" style="flex:none" data-l="${id}" data-done="${esc(x.id)}">${x.done?'다시 하기':'다 했어요'}</button><button class="btn2" data-ed="${id}" data-id="${esc(x.id)}">고치기</button><button class="btn2" data-del="${id}" data-id="${esc(x.id)}">지우기</button></div></li>`).join('')||`<li>${none}</li>`);
+  items('todo',todos(),'남은 할 일이 없어요.');items('leisure',leisure(),'아직 적은 것이 없어요. 하고 싶은 것을 하나 적어 보세요.');
+
+  $('thead').textContent=tk.length?`이번 달 ${tm}건, 모두 ${tk.length}건`:'아직 적은 문의가 없어요';
+  put('talks',tk.map(x=>`<li><h3>${esc(x.n)}</h3><p>${esc(x.t)}</p><p class="sub">${say(x.d)} · ${esc(x.f)}</p><div class="row"><select id="s-${esc(x.id)}" data-st="${esc(x.id)}" aria-label="${esc(x.n)} 상담 상태">${['새 문의','상담 중','마침'].map(s=>`<option${s===x.s?' selected':''}>${s}</option>`).join('')}</select><button class="btn2" data-del="talk" data-id="${esc(x.id)}">지우기</button></div></li>`).join('')||'<li>블로그, 티스토리, 명상 글 끝에 아래 안내글을 붙이면 읽은 분이 상담을 문의하기 쉬워집니다.</li>');
+  const cu=curUrl(),good=myUrl();field('c-url',cu);$('ctaneed').hidden=!!good;
+  document.querySelectorAll('.ctat').forEach(e=>{const x=CTA+(good?'\n'+good:'');if(e.textContent!==x)e.textContent=x});
+  $('ctasv').textContent=good?(dirty.cta?'저장하는 중이에요…':'이 주소가 안내글 끝에 붙습니다. 글마다 다시 적지 않아도 돼요.'):cu?'오픈채팅 주소는 https://open.kakao.com/ 으로 시작해요. 다시 확인해 주세요.':'한 번만 적어 두면 안내글 끝에 자동으로 붙습니다.';
+  $('where').textContent=mode==='db'&&!seen?'적은 내용은 나에게만 보이고, 다른 사람에게는 보이지 않습니다. 비밀번호나 계좌번호는 적지 마세요. 실수로 적었더라도 겁내지 말고, 그 글을 지우면 됩니다.':mode==='db'?'적은 내용은 내 클로드 계정에 저장됩니다. 같은 계정으로 열면 휴대폰과 컴퓨터에서 똑같이 보여요. 비밀번호나 계좌번호는 적지 마세요. 실수로 적었더라도 겁내지 말고, 그 글을 지우면 됩니다.':'적은 내용은 지금 쓰는 이 기기에만 저장됩니다. 다른 기기에서는 보이지 않아요. 비밀번호나 계좌번호는 적지 마세요. 실수로 적었더라도 겁내지 말고, 그 글을 지우면 됩니다.';
+}
+put('news',NEWS.map(n=>`<li><h3>${n[0]}</h3><p>${n[1]}</p><p class="sub tap"><a href="${n[3].replace(/&/g,'&amp;')}" target="_blank" rel="noopener">${n[2]} 보기</a></p></li>`).join(''));
+/* ---------- 놓치면 안 되는 날짜: 퇴직한 날에서 센다 ---------- */
+function dues(r){
+  const d=parse(r),out=add(d,1),f=out.getDate()===1?0:1; /* out: 직장 자격이 끝나는 날. 첫 지역보험료 달은 1일이면 그달, 아니면 다음 달 */
+  return[
+   {name:'퇴직금 받기',d:add(d,14),t:'회사와 따로 약속하지 않았다면 이날까지 받아야 합니다.',a:`<a class="act" href="${WT[1]}">물어보기, ${WT[0]}</a>`},
+   {name:'건강보험 임의계속가입 신청',d:new Date(out.getFullYear(),out.getMonth()+f+3,10),y:1,t:'첫 고지서가 제때 왔을 때의 날짜예요. 정확히는 첫 지역보험료 고지서의 납부기한부터 2개월 안입니다.',q:'건강보험료, 얼마나 나올까요?'},
+   {name:'실업급여 받는 기한',d:new Date(out.getFullYear()+1,out.getMonth(),out.getDate()-1),t:'신청 마감일이 아니에요. 이날이 지나면 남은 실업급여를 받지 못해요. 받는 데 몇 달이 걸리니 퇴직하면 바로 신청하세요.',q:'실업급여, 어떻게 받나요?'}]}
+$('ret').onchange=e=>{const v=e.target.value;if(!v){if(D.ret?.d)save('ret',{d:''});return}if(v<'2000'||v>'2100'){toast('퇴직한 날을 다시 확인해 주세요.');return}save("ret",{d:v})};
+
+/* 다 보고 나면 가장 가까운 날짜 한 줄만 남긴다 */
+function drawDates(T){
+  const r=D.ret?.d,e=$('ret'),fold=!!(r&&D.ret.ok);if(document.activeElement!==e)e.value=r||'';
+  $('dform').hidden=fold;$('dhint').hidden=!r;$('dates').classList.toggle('fold',fold);
+  const L=r?dues(r).map(x=>{const n=Math.round((x.d-parse(T))/864e5);return{...x,n,left:n<0?'지난 날짜예요':n?`${x.y?'약 ':''}${n}일 남았어요`:'오늘까지예요',on:`${x.d.getFullYear()}년 ${say(key(x.d))}${x.y?'쯤':''}까지`}}):[],near=L.find(x=>x.n>=0);
+  put('due',!r?'':fold?`<div class="near"><div><small>놓치면 안 되는 날짜</small>${near?`<b>${near.name}</b><span>${near.on}, <strong>${near.left}</strong></span>`:'<b>챙길 날짜가 모두 지났어요</b>'}</div><button class="btn2" data-dt="">날짜 보기·고치기</button></div>`
+    :`<ul>${L.map(x=>`<li class="${x.n<0?'past':''}"><details><summary><span><small>${x.name}</small><b>${x.on}</b><strong>${x.left}</strong></span></summary><div><p>${x.t}</p>${x.a||`<button class="act" data-q="${ASK.findIndex(a=>a[1]===x.q)}">먼저 할 일 보기</button>`}</div></details></li>`).join('')}</ul><button class="btn" data-dt="1">다 봤어요, 접기</button>`)}
+/* 할 일을 해낸 뒤 기록에 적히는 말. ASK와 순서가 같다 */
+const DONE=[
+['회사에 이직확인서 부탁하기','구직 등록하고 온라인 교육 듣기','고용센터에 가서 실업급여 신청하기'],
+['지역보험료 계산해 보기','피부양자가 될 수 있는지 확인하기','임의계속가입과 비교해 보기'],
+['예상연금 조회 화면 열어 보기','본인 확인하고 예상연금액 조회하기','연금 나이와 금액을 내 돈 흐름에 적기'],
+['직함을 빼고 나를 세 줄로 적기','가장 나다웠던 때 떠올려 적기','이번 주에 다시 해 볼 것 하나 고르기'],
+['조용한 10분 정하기','10분 영상을 보며 명상하기','일어나고 걷고 자는 시간 정하기'],
+['가까운 사람에게 마음 이야기하기','상담 전화 걸기'],
+['지난 검진 결과표 나란히 놓고 보기','해마다 기준을 벗어나는 수치에 동그라미 치기','가장 급한 것 하나를 병원에서 물어보기'],
+['의자에서 앉았다 일어나기 10번 하기','근력 운동과 걷기 하기','끼니마다 단백질 챙겨 먹기'],
+['미뤄 둔 것 세 가지 적기','무료 강좌 한 번 들어 보기','한 달 이어 갈지 정하기'],
+['우리 동네에 그 자격을 찾는 일자리가 있는지 보기','그 일을 하는 사람에게 하루 일과 묻기','국민내일배움카드 지원 확인하기'],
+['나가는 날 정하기','해 보고 싶던 것 하나 하기','쉬는 시간 미리 정하기'],
+['옛 동료나 친구에게 안부 보내기','동네 모임이나 강좌에 가 보기','봉사로 새 사람 만나기'],
+['아는 분들께 일을 찾는다고 말하기','중장년내일센터 상담 받고 이력서 고치기','일자리에 지원하고 적어 두기'],
+['일에서 가장 중요한 것 하나 고르기','일할 날과 시간 정하기','짧은 일로 먼저 해 보기']];
+/* ---------- 내가 해낸 일: 여기저기 적은 것을 날짜별로 모은다 ---------- */
+const CN=['돈','마음','건강','자기계발','여가','일'],CI=['money','heart','body','grow','sun','writing'],wins=()=>D.wins?.list||[];
+function events(){
+  const o=[],ad=(d,c,t,x)=>o.push({d:d||'',c,t,...x}),nm={};
+  for(const g of D.gone?.list||[])nm['x-'+g.id]=[g.c,g.t];
+  [[body(),2],[grow(),3],[job(),5]].forEach(([l,c])=>l.forEach(x=>nm['x-'+x.id]=[c,x.t]));
+  HABITS.slice(1).forEach(h=>nm[h[0]]=[5,h[1]+' 글쓰기']);
+  for(const m in D)if(m.startsWith('m-'))for(const d in D[m]){const v=D[m][d];
+    if(v.med)ad(d,1,v.med>1?`명상 ${v.med}분`:'명상');
+    if(v.dia)ad(d,1,'나를 돌아보는 다이어리 쓰기');
+    for(const k in v)if(nm[k]&&v[k])ad(d,...nm[k]);
+    [['note',1],['bodyn',2],['grown',3],['jobn',5]].forEach(([f,c])=>v[f]&&ad(d,c,v[f],{q:1}))}
+  for(const x of did()){if(OUT[x]){ad(D.steps.days?.find(y=>sx(y.x)===x)?.d,...OUT[x]);continue}const i=ASK.findIndex(a=>a[3].includes(x));if(i>=0)ad(D.steps.days?.find(y=>sx(y.x)===x)?.d,ASK[i][0],D.steps.list.some(y=>y!==x&&sx(y)===x&&y.includes('숨을 셉니다'))?'눈 감고 5분 동안 숨 세기':DONE[i]?.[ASK[i][3].indexOf(x)]||x)}
+  leisure().forEach(x=>x.done&&ad(x.dd,4,x.t,{id:x.id,l:'leisure'}));todos().forEach(x=>x.done&&ad(x.dd,5,x.t,{id:x.id,l:'todo'}));
+  wins().forEach(x=>ad(x.d,x.c,x.t,{id:x.id,l:'wins'}));
+  for(const d in D.review||{})if(D.review[d].some?.(Boolean))ad(d,1,'1분 점검하기');
+  return o.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:!!a.q-!!b.q||a.c-b.c)}
+function drawWins(T){
+  const ev=events(),real=ev.filter(e=>!e.q),n=real.length,ct=CN.map((_,i)=>real.filter(e=>e.c===i).length),days=[...new Set(real.map(e=>e.d).filter(Boolean))],X=[30,102,174,246,318,390],Y=[62,38,56,28,44,22];
+  put('winhome',n?`<a class="winbar" href="#record"><span><small>${real[0].d===T?'오늘도 한 걸음 나아갔어요':'한 걸음씩 걸어온 길'}</small><b>내가 해낸 일 ${n}가지</b><u>한꺼번에 보기</u></span><svg class="road" viewBox="0 0 420 86" role="img" aria-label="${CN.map((c,i)=>c+' '+ct[i]).join(', ')}"><path d="M30 62C66 62 66 38 102 38S138 56 174 56 210 28 246 28 282 44 318 44 354 22 390 22" fill="none" stroke="var(--line)" stroke-width="7" stroke-linecap="round"/>${X.map((x,i)=>`<circle cx="${x}" cy="${Y[i]}" r="${ct[i]?19:10}" fill="${ct[i]?CC[i]:'var(--bg)'}" stroke="${ct[i]?'var(--bg)':'var(--line)'}" stroke-width="4"/>${ct[i]?`<text x="${x}" y="${Y[i]+5.5}">${ct[i]}</text>`:''}`).join('')}</svg></a>`:'');
+  $('whead').textContent=n?`지금까지 ${n}가지를 해냈어요`:'아직 적은 기록이 없어요';
+  $('wsub').textContent=n?(days.length===1?`${say(days[0])}에 첫 기록을 남겼어요.`:days.length?`${say(days[days.length-1])}부터 ${days.length}일 동안 남긴 기록입니다.`:'앞으로 표시하는 일은 날짜와 함께 쌓입니다.'):'첫 화면에서 할 일이나 운동을 「했어요」로 표시하면 여기에 자동으로 모입니다.';
+  put('wcat',CN.map((c,i)=>`<li class="${ct[i]?'':'no'}">${icon(CI[i],i)}<span>${c}</span><b>${ct[i]}</b></li>`).join(''));
+  const by={};ev.forEach(e=>((by[e.d.slice(0,7)]??={})[e.d]??=[]).push(e));
+  const op=[...document.querySelectorAll('#wlist .mon')].map(m=>[m.dataset.m,m.open]);
+  put('wlist',Object.keys(by).sort().reverse().map((m,i)=>{const ds=Object.keys(by[m]).sort().reverse(),c=ds.flatMap(d=>by[m][d]).filter(e=>!e.q).length;
+    return`<details class="mon" data-m="${m}"${i?'':' open'}><summary>${m?`${m.slice(0,4)}년 ${+m.slice(5)}월`:'날짜 없이 표시한 일'} <small>${c}가지</small></summary><ul class="days">${ds.map((d,j)=>`<li style="--c:${CC[by[m][d][0].c]};--n:${CC[by[m][ds[j+1]]?.[0].c]||'transparent'}">${d?`<h3>${say(d)} ${WD[parse(d).getDay()]}요일${d===T?', 오늘':''}</h3>`:''}${by[m][d].map(e=>e.q?`<q>${esc(e.t)}</q>`:`<p><span>${CN[e.c]}</span>${esc(e.t)}${e.id?`<button class="btn2" data-ed="${e.l}" data-id="${esc(e.id)}" aria-label="${esc(e.t)} 고치기">고치기</button>`:''}${e.l==='wins'?`<button class="btn2" data-del="wins" data-id="${esc(e.id)}" aria-label="${esc(e.t)} 지우기">지우기</button>`:''}</p>`).join('')}</li>`).join('')}</ul></details>`}).join('')||'<p class="sub">기록이 생기면 날짜별로 나옵니다. 아래에 오늘 해낸 일을 하나 적어 보세요.</p>');
+  op.forEach(([m,o])=>{const e=document.querySelector(`#wlist [data-m="${m}"]`);if(e)e.open=o})}
+/* 답에 나온 할 일: 한 것을 표시하고, 다음에 와서 이어 한다 */
+/* 답에서 뺀 할 일. 이미 한 기록은 남긴다 */
+const OUT={'불안한 까닭을 한 줄로 적습니다. 적어 보면 막연하던 걱정이 또렷해집니다.':[1,'불안한 까닭을 한 줄로 적기']};
+/* 문장을 고치기 전에 표시한 기록도 알아본다 */
+const OLDS={'눈을 감고 5분만 숨을 셉니다. 들이쉴 때 하나, 내쉴 때 둘입니다.':'10분 명상 영상을 보며 따라 합니다. 아래 「영상 보며 명상하기」를 누르세요.','안 되면 「임의계속가입」과 견주어 봅니다. 직장 때 수준의 보험료를 최대 3년 내는 제도입니다.':'피부양자가 될 수 없으면 「임의계속가입」과 비교해 봅니다. 직장 다닐 때와 비슷한 보험료를 최대 3년 동안 내는 제도입니다.','불안한 까닭을 한 줄로 적습니다. 적으면 크기가 보입니다.':'불안한 까닭을 한 줄로 적습니다. 적어 보면 막연하던 걱정이 또렷해집니다.','되풀이해서 기준을 벗어난 것에 동그라미를 칩니다.':'해마다 기준을 벗어나는 수치에 동그라미를 칩니다.','가장 급한 것 하나를 골라 병원에서 묻고, 운동과 음식을 그것에 맞춥니다.':'가장 급한 것 하나를 골라 병원에서 물어보고, 운동과 음식을 거기에 맞춥니다.','근력 운동은 일주일에 두 번 넘게, 걷기는 매일 30분쯤 합니다.':'근력 운동은 일주일에 두 번 이상, 걷기는 매일 30분쯤 합니다.'},sx=x=>OLDS[x]||x,did=()=>(D.steps?.list||[]).map(sx),ndone=a=>a[3].filter(x=>did().includes(x)).length;
+const drawSteps=()=>{
+  document.querySelectorAll('#asks [data-ck]').forEach(b=>{const [q,i]=b.dataset.ck.split('-'),on=did().includes(ASK[q][3][i]);b.setAttribute('aria-checked',on);b.firstChild.textContent=on?'✓':+i+1});
+  document.querySelectorAll('#asks details').forEach(d=>{const a=ASK[d.dataset.q],n=ndone(a);d.querySelector('small').textContent=!n?'':n===a[3].length?'모두 했어요':`${a[3].length}개 중 ${n}개 했어요`});
+  const going=ASK.filter(a=>{const n=ndone(a);return n&&n<a[3].length}),a=going.find(a=>a[1]===D.steps?.last)||going[0];
+  $('resume').hidden=!a||!!$('asks').firstChild;
+  if(a){$('resume').dataset.re=ASK.indexOf(a);$('resume').innerHTML=`<span><small>이어서 하기 · ${a[3].length}개 중 ${ndone(a)}개 했어요</small>${a[1]}</span>`}};
+{const IN=['money','heart','body','grow','sun','writing'],one=a=>`<details data-q="${ASK.indexOf(a)}"><summary><span>${a[1]}<small></small></span></summary><div class="ans"><b>${a[2]}</b><p class="sub">한 일은 눌러서 표시해 두세요.</p><ol>${a[3].map((x,i)=>`<li><button class="ck" role="checkbox" aria-checked="false" data-ck="${ASK.indexOf(a)}-${i}"><i aria-hidden="true">${i+1}</i><span>${x}</span></button></li>`).join('')}</ol>${a[4]?`<p class="due"><strong>${a[4][0]}.</strong> ${a[4][1]}</p>`:''}${a[6]?`<p class="sub">${a[6]}</p>`:''}${a[5].length?`<div>${a[5].map(l=>`<a href="${l[1]}"${l[1][0]==='h'?' target="_blank" rel="noopener"':l[1][0]==='t'?' class="tel"':''}>${l[0]}</a>`).join('')}</div>`:''}</div></details>`;
+const PN=['돈','마음','건강','자기계발','여가','일'];
+$('pick').insertAdjacentHTML('afterbegin',PN.map((n,i)=>`<button data-p="${i}" aria-pressed="false">${icon(IN[i],i)}${n}</button>`).join(''));
+const pb=[...$('pick').querySelectorAll('[data-p]')];
+/* 답은 누른 버튼이 있는 줄 바로 밑에 놓는다 */
+const seat=()=>{const i=pb.findIndex(x=>x.getAttribute('aria-pressed')==='true');if(i<0)return;const c=getComputedStyle($('pick')).gridTemplateColumns.split(' ').length,t=pb[Math.min(pb.length-1,(Math.floor(i/c)+1)*c-1)];if(t.nextElementSibling!==$('asks'))t.after($('asks'))};
+addEventListener('resize',seat);
+$('pick').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;const y=b.getBoundingClientRect().top,on=b.getAttribute('aria-pressed')!=='true';for(const x of pb)x.setAttribute('aria-pressed',on&&x===b);$('asks').innerHTML=on?ASK.filter(a=>a[0]==b.dataset.p).map(one).join('')+`<button class="rec-go" data-cat="cat${+b.dataset.p+1}">${b.textContent}, 생활 기록하러 가기 ↓</button>`:'';$('asof').hidden=!on;drawSteps();seat();scrollBy({top:b.getBoundingClientRect().top-y,behavior:'instant'})};
+const openQ=q=>{const p=pb[ASK[q][0]];if(p.getAttribute('aria-pressed')!=='true')p.click();const d=document.querySelector(`#asks [data-q="${q}"]`);d.open=true;d.firstChild.focus({preventScroll:true});p.scrollIntoView({block:'start',behavior:'instant'})};
+$('resume').onclick=()=>openQ($('resume').dataset.re);
+$('due').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.q)return openQ(b.dataset.q);save('ret',{d:D.ret.d,ok:b.dataset.dt?1:0});$('dates').scrollIntoView({block:'nearest',behavior:'instant'});(b.dataset.dt?$('due').querySelector('button'):$('dates').querySelector('h2')).focus({preventScroll:true})}}
+$('hlinks').innerHTML=links(HL);$('wlinks').innerHTML=links(WL);$('rlinks').innerHTML=links(RL);
+
+/* ---------- 누르기 ---------- */
+const LISTS={wins,homes,todo:todos,talk:talks,leisure,body,grow,job};
+/* 적은 글을 그 자리에서 고친다 */
+function editText(b){
+  const d=b.dataset,f=d.nf||'note',box=b.closest('li,p'),at=box.closest('[id]'),old=d.en?day(d.en)[f]:LISTS[d.ed]().find(x=>x.id===d.id)?.t;if(old===undefined)return;
+  const F=document.createElement('form'),I=document.createElement(d.en?'textarea':'input'),done=()=>{at._h=null;render()};
+  F.className='edf';I.value=old;I.setAttribute('aria-label','고칠 글');if(!d.en)I.maxLength=120;I.autocomplete='off';
+  F.append(I);F.insertAdjacentHTML('beforeend','<button class="btn2 ok">저장</button><button type="button" class="btn2">취소</button>');
+  F.lastChild.onclick=e=>{e.stopPropagation();done()};
+  F.onsubmit=e=>{e.preventDefault();const t=I.value.trim();if(!t){toast('비어 있어요. 고칠 말을 적어 주세요.');I.focus();return}
+    at._h=null;if(t===old)return render();
+    if(d.en){setDay(d.en,{[f]:t});toast('고쳤어요.',()=>setDay(d.en,{[f]:old}))}
+    else{const to=v=>setL(d.ed,LISTS[d.ed]().map(x=>{if(x.id!==d.id)return x;const y={...x,t:v};delete y.ex;return y}));to(t);toast('고쳤어요.',()=>to(old))}};
+  if(box.tagName==='P')box.replaceWith(F);else box.replaceChildren(F);I.focus()}
+const setL=(id,l)=>save(id,{list:l});
+$('app').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,T=key(new Date());
+  if(d.cat){const c=$(d.cat);c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});c.querySelector('h2').focus({preventScroll:true})}
+  else if(d.ck){const [q,i]=d.ck.split('-'),x=ASK[q][3][i],l=did();on=!l.includes(x),ds=(D.steps?.days||[]).filter(y=>sx(y.x)!==x);save('steps',{list:on?[...l,x]:l.filter(y=>y!==x),days:on?[...ds,{x,d:T}]:ds,last:ASK[q][1]});if(on)toast('적어 두었어요. 첫 화면 「내 생활 기록하기」의 「내가 해낸 일」에서 모아 볼 수 있어요.')}
+  else if(d.rv){const a=[...(D.review?.[T]||[0,0,0,0,0,0])];a[d.rv]=+d.n;save('review',{...D.review,[T]:a})}
+  else if(d.h)toggle(T,d.h,d.n||HABITS.find(h=>h[0]===d.h)[1]);
+  else if(d.s)save('plan',{...D.plan,start:+d.s});
+  else if(d.day)d.dd?toggle(d.day,'dia','다이어리'):toggle(d.day,'med','명상');
+  else if(d.ed||d.en)editText(b);
+  else if(d.note&&d.nf==='dian'){const {dian,diaq,dia}=day(d.note);setDay(d.note,{dian:'',diaq:'',dia:0});toast('다이어리를 지웠어요.',()=>setDay(d.note,{dian,diaq,dia}))}
+  else if(d.note){const f=d.nf||'note',o=day(d.note)[f];setDay(d.note,{[f]:''});toast('한 줄을 지웠어요.',()=>setDay(d.note,{[f]:o}))}
+  else if(d.done)setL(d.l,LISTS[d.l]().map(x=>x.id===d.done?{...x,done:!x.done,dd:x.done?'':T}:x));
+  else if(d.del){const l=LISTS[d.del](),i=l.findIndex(x=>x.id===d.id),x=l[i];if(!x)return;if(editing===d.id)endEdit();const gc={body:2,grow:3,job:5}[d.del];if(gc&&Object.keys(D).some(m=>m.startsWith('m-')&&Object.values(D[m]).some(v=>v['x-'+x.id])))save('gone',{list:[...(D.gone?.list||[]).filter(g=>g.id!==x.id),{id:x.id,t:x.t,c:gc}]});setL(d.del,l.filter(y=>y!==x));toast('지웠어요.',()=>{const k=[...LISTS[d.del]()];k.splice(i,0,x);setL(d.del,k)})}
+  else if(d.edit){const h=homes().find(x=>x.id===d.edit);if(!h)return;editing=h.id;$('h-name').value=h.name;$('h-old').value=h.old;$('h-now').value=h.now||'';$('h-memo').value=h.memo||'';editUI();$('hform').scrollIntoView({block:'start'});$('h-name').focus({preventScroll:true})}});
+$('talks').addEventListener('change',e=>{const i=e.target.dataset.st;if(i)setL('talk',talks().map(x=>x.id===i?{...x,s:e.target.value}:x))});
+const reads=()=>['old','now'].forEach(k=>{const n=num($('h-'+k).value);$('r-'+k).textContent=n?won(n)+'으로 적습니다':''});
+$('hform').addEventListener('input',reads);
+const editUI=()=>{reads();$('hft').textContent=editing?'집 정보 고치기':'지켜볼 집 적기';$('hsave').textContent=editing?'고친 내용 저장':'적어 두기';$('hcancel').hidden=!editing};
+const endEdit=()=>{editing=null;$('hform').reset();editUI()};
+$('hcancel').onclick=endEdit;
+$('hform').onsubmit=e=>{e.preventDefault();const o=num($('h-old').value);if(!o){toast('처음 적는 집값을 숫자로 적어 주세요.');$('h-old').focus();return}
+  const h={id:editing&&!editing.startsWith('x')?editing:uid(),name:$('h-name').value.trim(),old:o,now:num($('h-now').value),memo:$('h-memo').value.trim()};
+  const l=homes(),real=l.map(x=>x.id===editing?h:x).filter(x=>!x.ex);if(!real.includes(h))real.unshift(h);setL('homes',real);endEdit();toast('적어 두었어요.')};
+$('tform').onsubmit=e=>{e.preventDefault();const t=$('t-text').value.trim();if(!t)return;setL('todo',[{id:uid(),t},...todos().filter(x=>!x.ex)]);e.target.reset();toast('추가했어요.')};
+for(const p of ['body','grow','job']){
+  $(p+'-f').onsubmit=e=>{e.preventDefault();const t=$(p+'-t').value.trim();if(!t)return;setL(p,[...LISTS[p](),{id:uid(),t}]);e.target.reset();toast('추가했어요. 위 목록과 첫 화면에 나옵니다.')};
+  $(p+'-nf').onsubmit=e=>{e.preventDefault();const k=key(new Date()),f=p+'n',t=$(p+'-n').value.trim(),o=day(k)[f];if(!t)return;setDay(k,{[f]:o?o+'\n'+t:t});e.target.reset();toast('적어 두었어요.')}}
+$('wform').onsubmit=e=>{e.preventDefault();const t=$('w-text').value.trim();if(!t||!$('w-cat').value)return;setL('wins',[{id:uid(),d:key(new Date()),c:+$('w-cat').value,t},...wins()]);e.target.reset();toast('적어 두었어요. 위 기록에 쌓였습니다.')};
+$('lform').onsubmit=e=>{e.preventDefault();const t=$('l-text').value.trim();if(!t)return;setL('leisure',[{id:uid(),t},...leisure()]);e.target.reset();toast('추가했어요.')};
+$('qform').onsubmit=e=>{e.preventDefault();const n=$('q-name').value.trim(),t=$('q-topic').value.trim();if(!n||!t)return;setL('talk',[{id:uid(),d:key(new Date()),n,t,f:$('q-from').value,s:'새 문의'},...talks()]);e.target.reset();toast('적어 두었어요.')};
+$('dform2').onsubmit=e=>{e.preventDefault();const k=key(new Date()),t=$('d-text').value.trim(),o=day(k).dian;if(!t)return;setDay(k,{dian:o?o+'\n'+t:t,diaq:day(k).diaq||dqOf(k),dia:1});e.target.reset();toast('적어 두었어요. 오늘 날짜에 표시했습니다.')};
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{const e=b.closest('.band').querySelector('.ctat');
+  try{await navigator.clipboard.writeText(e.textContent);toast(myUrl()?'주소까지 복사했어요. 글 끝에 붙여넣으세요.':'글만 복사했어요. 오픈채팅 주소를 적어 두면 함께 복사됩니다.')}
+  catch{getSelection().selectAllChildren(e);toast('글이 선택되었어요. 길게 누르거나 Ctrl+C로 복사하세요.')}});
+
+
+/* ---------- 명상 시간 ---------- */
+let min=5,run=null,ac,iv,lock;
+const bell=()=>{if(!ac)return;[523,1046,1570].forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.value=f;g.gain.setValueAtTime(.22/(i+1),t);g.gain.exponentialRampToValueAtTime(.0001,t+4-i);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+4)})};
+const mmss=s=>Math.floor(s/60)+':'+pad(s%60);
+function tdraw(){
+  $('mins').innerHTML||=[3,5,10,20].map(m=>`<button data-m="${m}">${m}분</button>`).join('');
+  [...$('mins').children].forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===min));
+  $('mins').hidden=!!run;$('calm').classList.toggle('run',!!run);$('go').textContent=run?'그만하기':'시작';
+  if(!run){$('clock').textContent=mmss(min*60);$('breath').textContent='준비되면 시작';return}
+  const el=Date.now()-run.at,left=Math.ceil((run.min*6e4-el)/1000);
+  if(left<=0)return stop(true);
+  $('clock').textContent=mmss(left);$('breath').textContent=el%8000<4000?'하나, 들이쉬고':'둘, 내쉬고'}
+function stop(done){
+  const m=done?run.min:Math.floor((Date.now()-run.at)/6e4),k=key(new Date(run.at));run=null;clearInterval(iv);lock?.release?.().catch(()=>{});lock=null;tdraw();
+  if(done)bell();
+  if(m>0){setDay(k,{med:(day(k).med||0)+m});toast(`${m}분 명상을 기록했어요.`)}else toast('1분이 안 되어 기록하지 않았어요.')}
+function start(at){run={at,min};clearInterval(iv);iv=setInterval(tdraw,250);tdraw()}
+$('mins').onclick=e=>{const m=e.target.dataset.m;if(m){min=+m;tdraw()}};
+$('go').onclick=()=>{if(run)return stop(false);try{ac??=new(window.AudioContext||webkitAudioContext)();ac.resume();bell()}catch{}try{navigator.wakeLock?.request('screen').then(l=>run?lock=l:l.release()).catch(()=>{})}catch{}start(Date.now())};
+
+/* ---------- 화면 바꾸기 ---------- */
+let cur='home',homeY=0;
+function route(first){
+  const vs=[...document.querySelectorAll('[data-v]')],w=location.hash.slice(1),v=vs.some(s=>s.dataset.v===w)&&(owner()||!/^(talk|writing)$/.test(w))?w:'home';
+  if(v===cur&&!first)return;
+  if(cur==='home'&&v!=='home')homeY=route.y||0;
+  vs.forEach(s=>s.hidden=s.dataset.v!==v);const was=cur;cur=v;['plan','views'].forEach(i=>dirty[i]||saved(i,SV));render();
+  if(first)return;
+  if(v==='home'){scrollTo(0,homeY);document.querySelector(route.ask&&`#ask a[href="#${was}"]`||`#board a[href="#${was}"],#winhome a[href="#${was}"],#rvhome a[href="#${was}"],#ref a[href="#${was}"]`)?.focus({preventScroll:true})}
+  else{scrollTo(0,0);document.querySelector(`[data-v=${v}] h1`).focus({preventScroll:true})}}
+for(const i of ['ask','winhome','board','rvhome','ref'])$(i).addEventListener('click',()=>{route.y=scrollY;route.ask=i==='ask'});
+addEventListener('hashchange',()=>route());
+document.querySelectorAll('.top h1').forEach(h=>h.style.outline='none');
+
+let today=key(new Date());
+const check=()=>{const k=key(new Date());if(k!==today){today=k;render()}if(run)tdraw()};
+setInterval(check,30000);document.addEventListener('visibilitychange',check);
+
+/* 새 판이 올라와도 쓰던 글이 남도록 */
+const DR=['d-text','h-name','h-old','h-now','h-memo','body-t','body-n','grow-t','grow-n','job-t','job-n','t-text','l-text','w-text','w-cat','q-name','q-topic','q-from'];
+const hot=window.claude?.hot;
+const begin=d=>{d=d||{};DR.forEach(i=>{if(d.f?.[i])$(i).value=d.f[i]});editing=d.editing||null;editUI();min=d.min||5;route(true);tdraw();boot().then(()=>{if(d.run)start(d.run)})};
+hot?.snapshot?.(()=>({f:Object.fromEntries(DR.map(i=>[i,$(i).value])),editing,min,run:run?.at||0}));
+hot?.ready?hot.ready(begin):begin(hot?.data);
+}
+</script>
+</body>
+</html>
