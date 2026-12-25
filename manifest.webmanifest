@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "퇴직에서 은퇴까지, 다시 나로",
-  "short_name": "은퇴, 다시 나로",
+  "name": "Restart Me",
+  "short_name": "Restart Me",
   "description": "퇴직 후 생활을 스스로 점검하고, 130가지 질문의 답을 찾아보는 무료 앱입니다.",
   "lang": "ko",
   "start_url": "/myway/",

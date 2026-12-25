@@ -25,7 +25,7 @@ if((android||ios)&&home){
   st.textContent='#apptop{background:#cfe85c;color:#0e2a33;padding:12px 18px}#apptop div{display:flex;align-items:center;gap:12px}#apptop img{width:48px;height:48px;border-radius:12px}#apptop b{flex:1;font-size:19px;line-height:1.3}#apptop button{flex:none;min-height:52px;padding:6px 18px;border:0;border-radius:12px;background:#0e2a33;color:#fff;font-weight:700;font-size:19px}#apptop p{margin-top:10px;font-size:19px;font-weight:600;line-height:1.5}';
   document.head.append(st);
   const bar=document.createElement('div');bar.id='apptop';
-  bar.innerHTML='<div><img src="/icon-192.png" alt=""><b>은퇴, 다시 나로</b><button type="button">앱으로 설치</button></div><p role="status" hidden></p>';
+  bar.innerHTML='<div><img src="/icon-192.png" alt=""><b>Restart Me</b><button type="button">앱으로 설치</button></div><p role="status" hidden></p>';
   home.prepend(bar);bar.querySelector('button').addEventListener('click',()=>install(bar.querySelector('p')));
   addEventListener('appinstalled',()=>{bar.hidden=true});
 }
