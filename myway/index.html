@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>퇴직 후의 고민, 스스로 답을 찾는 곳</title>
 <meta name="description" content="퇴직하고 마음에 걸리는 돈, 마음, 건강, 일을 스스로 묻고 답하며 정리하는 무료 도구입니다. 가입 없이 바로 씁니다.">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0e2a33">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="은퇴, 다시 나로">
 <link rel="canonical" href="https://chamna1.github.io/myway/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
@@ -367,6 +372,7 @@ p,.sub,.ans li{text-wrap:pretty}
   <div class="rechead"><div class="in"><h2>내 생활 기록하기</h2><p class="sub">아래에서 오늘 한 일을 표시하면 「내가 해낸 일」에 하나씩 쌓입니다.</p></div></div>
   <div id="winhome"></div>
   <nav id="board" aria-label="상황별 보기"></nav>
+  <div class="band" id="appbox" hidden><div class="in stackv"><h2>휴대폰에 앱으로 설치하기</h2><p class="sub">생활 기록과 130가지 답을 앱 하나에 담았어요. 무료이고 가입도 없습니다.</p><div><button class="btn" id="appgo" type="button">앱으로 설치</button></div><p id="apphow" role="status" hidden></p></div></div>
   <div class="band ref" id="ref"><div class="in stackv"><h2>참고 정보</h2><p class="sub">퇴직 후의 생활을 더 읽고 보고 싶을 때 눌러 보세요.</p><div class="links" id="rlinks"></div><p id="mine" hidden>나에게만 보이는 기록: <a href="#writing">글쓰기</a> · <a href="#talk">상담 문의</a></p></div></div>
   <div class="band talkband"><div class="in"><div><h2>퇴직 후의 고민, 함께 이야기해요</h2><p>버튼을 누르면 카카오톡 오픈채팅이 열립니다.</p></div><a class="chat" href="https://open.kakao.com/o/sqA8ujZi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5C6.5 3.5 2 7 2 11.3c0 2.8 1.9 5.2 4.700 6.600L5.700 21.500l4.200-2.700c.7.1 1.400.2 2.100.2 5.500 0 10-3.500 10-7.700S17.500 3.500 12 3.500z"/></svg>퇴직 고민, 채팅으로 상담하기</a></div></div>
 </section>
@@ -1022,5 +1028,6 @@ hot?.snapshot?.(()=>({f:Object.fromEntries(DR.map(i=>[i,$(i).value])),editing,mi
 hot?.ready?hot.ready(begin):begin(hot?.data);
 }
 </script>
+<script src="/app.js"></script>
 </body>
 </html>
