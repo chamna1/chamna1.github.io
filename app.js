@@ -1,12 +1,11 @@
-/* 두 사이트(내 생활, 130가지 답)를 한 앱으로 묶습니다. 아래 메뉴는 앱으로 열었을 때만 보입니다. */
+/* 두 사이트(내 생활, 130가지 답)를 한 앱으로 묶습니다. 아래 메뉴는 앱과 휴대폰 화면에서 보입니다. */
 (()=>{
 const box=document.getElementById('appbox'),go=document.getElementById('appgo'),how=document.getElementById('apphow'),ua=navigator.userAgent;
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){tabs();return}
-if(!box)return;
-let ask=null;box.hidden=false;
+let ask=null;if(box)box.hidden=false;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});
-addEventListener('appinstalled',()=>{box.hidden=true});
+addEventListener('appinstalled',()=>{if(box)box.hidden=true});
 const HOME='https://chamna1.github.io/myway/?app=1',kakao=/KAKAOTALK/i.test(ua),android=/Android/.test(ua),ios=/iPhone|iPad/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
 async function install(out){
   const say=s=>{out.textContent=s;out.hidden=false};
@@ -17,9 +16,10 @@ async function install(out){
   if(ios)say('화면의 공유 버튼(네모에서 위로 나온 화살표)을 누르고 「홈 화면에 추가」를 고르세요. 지금까지 적은 기록은 앱으로 옮겨지지 않을 수 있으니, 설치한 뒤에는 앱에서 적어 주세요.');
   else say('오른쪽 위나 아래의 메뉴를 열고 「홈 화면에 추가」를 고르세요. 이미 설치했다면 홈 화면에서 아이콘을 찾아보세요.');
 }
-go.addEventListener('click',()=>install(how));
+go?.addEventListener('click',()=>install(how));
 /* 휴대폰에서는 맨 위에도 설치 버튼을 둡니다. */
-const home=document.querySelector('[data-v=home]');
+const home=document.querySelector('[data-v=home],#v-home');
+if(android||ios)tabs();
 if((android||ios)&&home){
   const st=document.createElement('style');
   st.textContent='#apptop{background:#cfe85c;color:#0e2a33;padding:12px 18px}#apptop div{display:flex;align-items:center;gap:12px}#apptop img{width:48px;height:48px;border-radius:12px}#apptop b{flex:1;font-size:19px;line-height:1.3}#apptop button{flex:none;min-height:52px;padding:6px 18px;border:0;border-radius:12px;background:#0e2a33;color:#fff;font-weight:700;font-size:19px}#apptop p{margin-top:10px;font-size:19px;font-weight:600;line-height:1.5}';
